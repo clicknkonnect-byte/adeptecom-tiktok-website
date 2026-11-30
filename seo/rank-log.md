@@ -1,5 +1,31 @@
 # Rank & content log
 
+## GA4 snapshot — 2026-11-30 (last 28 days, property 555389766)
+
+| Channel | Sessions |
+|---|---|
+| Direct | 117 |
+| Organic Search | 22 |
+| AI Assistant | 20 |
+| Referral | 12 |
+| Organic Social | 2 |
+| Paid Search | 2 |
+
+- Event counts (28d, filtered to the four lead events): audit_cta_click 18, contact_whatsapp 8, **form_submit 4** (form submissions, not confirmed customers), generate_lead 4.
+- AI-assistant sessions (chatgpt.com/perplexity.ai/gemini.google.com/copilot.microsoft.com): 21 total by landing page — chatgpt.com landing on `/service-creators.html` (9), `/` (6), `(not set)` (3), `/service-live.html` (2); gemini.google.com landing on `/blog/tiktok-shop-ai-automation.html` (1). Still no other blog post picking up an AI-assistant landing.
+- Read-only pull per step 6c; no refresh-target override indicated (no blog post among the high-volume AI-assistant landing pages).
+
+## GSC snapshot — 2026-11-30 (REFRESH run, Mon)
+- Sitemap `https://adeptecom.co/sitemap.xml`: 0 errors, 0 warnings, 41 submitted / **0 indexed** (stale/lagging sitemap-level counter, as in every prior snapshot — URL Inspection below confirms real pages are indexed). Legacy `http://` sitemap index + 3 legacy `sitemap-8/14/18.xml` entries remain registered from 2024 — still needs manual removal in the GSC UI.
+- Selection: `priority-queue.md` row #8, `best-tiktok-shop-agency-for-ecommerce-brands.html` (166 impr, pos 67.1 per the queue's 2026-11-18 build; 222 impr, pos 53.66 in this run's live 28d pull) — the top open row not in its 14-day cooldown (rows #1-#7 marked done 2026-11-19 through 2026-11-27; this page was last refreshed 2026-11-11, cooldown cleared 2026-11-25). A page-filtered page×query pull returned 37 query rows for this page. Applying the selection rules (5+ impressions, position 4-25 preferred, commercial/buyer intent): two queries cleared the bar — "identify agencies offering end-to-end support for tiktok shop setups." (6 impr, pos 10) is already fully answered on this page (its own H2 #2 and FAQ, added in the 2026-11-11 run), so it isn't a usable new target; "tiktok shop growth agency" (5 impr, pos 5.4) was not yet covered anywhere on the page and became this run's pick — a strong existing position, clean commercial/buyer-agency intent, and nothing on the hard blocklist. Added a new H2 #5 ("Is this a TikTok Shop growth agency, built to scale GMV over time, not just launch it?") answering the query first, plus a matching FAQ Q&A in both the HTML and the `FAQPage` JSON-LD; renumbered the old H2s 5-8 to 6-9. The page's title/meta ("Digital Agency for TikTok-First Ecommerce Brands") stayed as-is — "digital agency for tiktok-first ecommerce brands" is still the page's biggest query (24 impr vs. 5 for "tiktok shop growth agency"), so per the playbook's rule the new query was added as a secondary H2/FAQ topic rather than a retitle.
+- Search analytics (28d, `dimensions:["query"]`, row_limit 25): still dominated by brand-term typos/variants (adeptecom, adept seo, adeptek, adepteo, adepto, adeptt, adexico, adept law firm, apetu e.com) and unrelated queries. Notable TikTok Shop terms: "digital agency for tiktok-first ecommerce brands" (24 impr, pos 60), "automate your tiktok shop product listings" (15 impr, pos 64.87), "best tiktok shop agency" (5 impr, pos 47.4), "best tiktok shop agency for dtc brands" (5 impr, pos 86), "amazon and tiktok shop multi-channel selling tips" (3 impr, pos 11), "amazon to tiktok shop expansion strategy" (4 impr, pos 1). No restricted/prohibited-product or blocklisted queries appeared.
+- Search analytics (28d, `dimensions:["page"]`, row_limit 25): `best-tiktok-shop-agency-for-ecommerce-brands.html` (this run's target, 222 impr, pos 53.66) was confirmed as the correct pick. `tiktok-shop-agency-usa.html` (169 impr, pos 81.55, queue row #9) is now the next-highest-volume open-queue page. `tiktok-shop-creator-affiliate-commission-rates.html` (33 impr, pos 39.67, queue row #14) remains a standing candidate. `tiktok-shop-compliance-requirements-usa.html` (last run's target, 37 impr, pos 27.89) holds a stable mid-tier position.
+- **URL Inspection, this run's refresh target** (`best-tiktok-shop-agency-for-ecommerce-brands.html`): **"Submitted and indexed"** (verdict PASS, last crawled 2026-11-20, Breadcrumbs rich result detected, referring URL `https://adeptecom.co/`). **URL Inspection, previous run's refresh target** (`tiktok-shop-compliance-requirements-usa.html`): **"Submitted and indexed"** (verdict PASS, last crawled 2026-11-12, Breadcrumbs rich result detected).
+- Takeaway: priority-queue row #8 was the correct, highest-volume open pick, and its page×query data cleanly separated an already-answered query (end-to-end setup support) from a genuinely new one (growth agency) at an even stronger position. `tiktok-shop-agency-usa.html` (queue row #9, 169 impr, pos 81.55) is the clearest pick to flag for the next REFRESH run.
+
+## AEO citation check (step 6) — nothing due this run
+- No row in the "AEO check" table below (Rank monitoring) currently reads `AEO check = not checked yet` — every logged post has already been checked at least once. New-post publishing (which is what adds rows to that table) remains paused until 2026-12-14, so no new rows have been created to check. No WebSearch citation check was run this turn; nothing was skipped that was due.
+
 ## GA4 snapshot — 2026-11-27 (last 28 days, property 555389766)
 
 | Channel | Sessions |
@@ -628,6 +654,7 @@ One row per refreshed page (REFRESH runs, Mon/Wed/Fri). Skip pages refreshed in 
 
 | Date | Page | Target query | Before (GSC 28d) | Change |
 |---|---|---|---|---|
+| 2026-11-30 | blog/best-tiktok-shop-agency-for-ecommerce-brands.html | tiktok shop growth agency | pos 5.4 (5 impr) | new H2 #5 on growth-agency framing (contribution profit, written staffing plan, US GMV growth context); matching FAQ (HTML + JSON-LD); renumbered old H2 5-8 to 6-9 |
 | 2026-10-23 | blog/tiktok-shop-for-beauty-brands.html | tiktok shop beauty / beauty product feed for tiktok | pos 17.5 (11 impr) / 32 | title+meta; new H2 on beauty product feed; FAQ |
 | 2026-10-23 | blog/tiktok-shop-vs-amazon-for-brands.html | tiktok to amazon funnel | pos 24 (11 impr) | title+meta; new H2 on TikTok-to-Amazon funnel; FAQ |
 | 2026-10-23 | blog/why-is-my-tiktok-shop-listing-rejected.html | listing rejected missing attributes | pos 17 | title+meta; new H2 on fixing missing attributes; FAQ |

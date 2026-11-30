@@ -349,6 +349,8 @@ buyer-checklist angles worth their own future H2 or post.
 
 | 88 | tiktok shop gmv max cold start budget for new products with no sales history | informational | todo |
 | 89 | ask a tiktok shop agency for a full landed-cost model before signing | commercial | todo |
+| 90 | ask a tiktok shop agency how they measure contribution profit, not just gmv | commercial | todo |
+| 91 | ask a tiktok shop agency for their staffing plan in writing before signing | commercial | todo |
 
 Rows 88-89 added 2026-11-26 (live research) — sourced while researching this
 run's refresh target (`tiktok-shop-marketing-agency-for-startups.html`): TikTok's
@@ -359,3 +361,18 @@ H2 answered that at a high level; a second, narrower buyer-vetting angle from
 agency-hiring guides (asking for a full landed-cost model, not just a retainer
 quote, before signing) was not used on this page and is worth its own future
 H2 or post.
+
+Rows 90-91 added 2026-11-30 (live research) — sourced while researching this
+run's refresh target (`best-tiktok-shop-agency-for-ecommerce-brands.html`,
+target query "tiktok shop growth agency"): buyer-hiring guides repeatedly
+raise contribution profit (not just headline GMV) as the metric a real
+growth-minded agency should report on, and a written staffing plan (who
+actually runs the account day to day vs. who pitched the deal) as a
+pre-signing ask — both distinct from the "red flags" and "pricing
+transparency" angles already covered on this page. A separate search on US
+TikTok Shop GMV trends surfaced Momentum Works' H1 2026 figure (US GMV
+roughly $11.8B, more than double the same period a year earlier, making the
+US the platform's largest single market) and eMarketer's full-year 2026
+estimate (~$23.4B) — used in this run's new H2, generically and attributed
+to "industry reports," to frame why ongoing growth management matters more
+as the US market scales, not as an Adeptecom-specific number.
