@@ -376,3 +376,19 @@ US the platform's largest single market) and eMarketer's full-year 2026
 estimate (~$23.4B) — used in this run's new H2, generically and attributed
 to "industry reports," to frame why ongoing growth management matters more
 as the US market scales, not as an Adeptecom-specific number.
+
+| 92 | tiktok shop affiliate program agency vs general influencer agency | commercial | todo |
+| 93 | ask a tiktok shop affiliate agency for a redacted shop health dashboard screenshot before signing | commercial | todo |
+
+Rows 92-93 added 2026-12-02 (live research) — sourced while researching this
+run's refresh target (`service-creators.html`, target query "tiktok shop
+affiliate program agency," 14 impr/pos 69.2 in GSC). Buyer-vetting guides
+repeatedly frame the agency-selection question as "do they run the commerce
+layer (commissions, sample allocation, GMV tracking) or only the content
+layer (booking posts)," plus asking for proof such as a redacted Shop Health
+dashboard screenshot before signing — the first angle was used in this run's
+new H3 section and FAQ; the second (dashboard-proof ask) was not used on this
+page and is worth its own future H2/FAQ on a buyer-checklist post. A separate
+search on US TikTok Shop affiliate GMV share found sources disagreeing
+sharply (one vendor blog says ~42% of platform GMV, another says 60-70%), so
+no specific percentage was used anywhere on this page.
