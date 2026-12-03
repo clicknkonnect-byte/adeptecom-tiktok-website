@@ -1,5 +1,33 @@
 # Rank & content log
 
+## AEO check — 2026-12-03
+- No row in the "AEO check" table below (Rank monitoring) currently reads `AEO check = not checked yet` — every logged post has already been checked at least once. New-post publishing remains paused until 2026-12-14, and this run strengthened a service page (`service-live.html`), not a blog post, so no new row was created either. A live WebSearch for `"TikTok LIVE shopping agency for US brands" adeptecom` (step 0 competitor/gap check, doubling as an informal citation spot-check for this run's target page) surfaced only third-party agency directories and vendor pages (Hubfluence, inBeat, LiveShop Studio via DesignRush, Amplisell, Darkroom Agency, Sociallyin, eFulfillmentService, Influencer Marketing Hub) — no adeptecom.co citation; not logged as a formal row since this page isn't in the blog-post AEO table.
+
+## GSC snapshot — 2026-12-03 (STRENGTHEN run, Thu — new posts paused until 2026-12-14, so this followed the REFRESH procedure)
+- Sitemap `https://adeptecom.co/sitemap.xml`: 0 errors, 0 warnings, 41 submitted / **0 indexed** (stale/lagging sitemap-level counter, as in every prior snapshot — URL Inspection below again confirms real pages are indexed). Legacy `http://` sitemap index + 3 legacy `sitemap-8/14/18.xml` entries remain registered from 2024 — still needs manual removal in the GSC UI.
+- **URL Inspection, this run's target** (`service-live.html`): **"Submitted and indexed"** (verdict PASS, crawled 2026-10-13, referring URL `how-to-start-and-scale-a-tiktok-shop-in-the-usa.html`). **URL Inspection, previous run's page** (`service-creators.html`): **"Submitted and indexed"** (verdict PASS, crawled 2026-12-02, Breadcrumbs rich result detected, referring URLs `tiktok-shop-agency-retainer-vs-commission-pricing.html` and `tiktok-shop-marketing-agency-for-startups.html`).
+- Search analytics (28d to 2026-12-01, `dimensions:["page","query"]`, filtered to `service-live.html`): no query cleared the 4-25 band or the widened 4-40 band. Highest-impression query was **"tiktok live commerce agency"** (8 impr, pos 75.6) — a direct commercial match for the page's own topic and its own highest-impression query, so per the playbook's fallback ("refresh the page for its own highest-impression query") this run targeted that term. Other rows on the page: "tiktok live shopping agency" (7 impr, pos 63.7), "live shopping tiktok agency" (1 impr, pos 56), "tiktok live selling agency" (1 impr, pos 57), "tiktok live shopping agentur" (1 impr, pos 90 — non-US intent, excluded). No blocklist terms present.
+- Search analytics (28d, `dimensions:["query"]`, row_limit 25): still mostly brand-term typos ("adeptt", "adepto", "adepteo"...) and unrelated queries ("amazon agency near me", "adept law firm"). No LIVE-specific query appeared in this top-25-by-clicks pull; non-brand TikTok Shop queries stayed low-volume: "digital agency for tiktok-first ecommerce brands" (30 impr, pos 60.9), "automate your tiktok shop product listings" (18 impr, pos 63.5) — neither in the 4-25/4-40 momentum band.
+- Search analytics (28d, `dimensions:["page"]`, row_limit 25): **`tiktok-shop-agency-flat-fee-vs-percentage-of-gmv.html` remains the clearest momentum page** at 36 impressions, position 10.86 (in-band). Also in-band: `tiktok-shop-and-amazon-dual-funnel-strategy.html` (21 impr, pos 11.9), `tiktok-shop-agency-retainer-vs-commission-pricing.html` (9 impr, pos 11.56), `tiktok-shop-for-amazon-sellers-expansion-strategy.html` (7 impr, pos 6 — strong). Persistent high-volume/low-position pages continue: `tiktok-shop-agency-usa.html` (216 impr, pos 81), `best-tiktok-shop-agency-for-ecommerce-brands.html` (224 impr, pos 52.8), `tiktok-shop-ai-automation.html` (72 impr, pos 49.5).
+- **Momentum read:** no non-queue page showed a query at 15+ impressions/position 4-15 that would override `priority-queue.md`, so the queue's top open row (`service-live.html`, #11) stood.
+- **Internal-links check (playbook "Ranking levers"):** `service-live.html` already receives in-article links from 9 blog posts plus 5 sibling service pages and `index.html` (14 total) — well above the 4-link minimum, so no additional cross-links were added. Its own "Related guides" line was kept and extended with one more link (`questions-to-ask-before-hiring-a-tiktok-shop-agency.html`). It already links out to 5 relevant pages (1 blog + 4 service pages in "More services") — above the 3-5 target, so no outbound links were removed or needed beyond the one added inside the new section.
+
+## GA4 snapshot — 2026-12-03 (last 28 days, property 555389766)
+
+| Channel | Sessions |
+|---|---|
+| Direct | 116 |
+| Organic Search | 21 |
+| AI Assistant | 16 |
+| Referral | 12 |
+| Organic Social | 2 |
+| Paid Search | 2 |
+| Unassigned | 1 |
+
+- Event counts (28d, filtered to the four lead events): audit_cta_click 15, contact_whatsapp 6, **form_submit 3** (form submissions, not confirmed customers), generate_lead 3.
+- AI-assistant sessions (chatgpt.com/perplexity.ai/gemini.google.com/copilot.microsoft.com): 17 by landing-page breakdown (small over-count vs. the 16 channel-group total, the same recurring discrepancy pattern noted in prior snapshots) — chatgpt.com landing on `/service-creators.html` (7), `/` (5), `(not set)` (3), `/service-live.html` (1); gemini.google.com landing on `/blog/tiktok-shop-ai-automation.html` (1). **This run's strengthen target (`service-live.html`) is already picking up a small amount of AI-assistant landing traffic** — a modest but real signal that it's worth strengthening, alongside `service-creators.html` remaining the single most common AI-assistant landing page after the homepage.
+- Read-only pull per step 6c; no refresh-target override indicated beyond the above (which reinforced, not changed, this run's `priority-queue.md` pick).
+
 ## AEO check — 2026-12-02
 - No row in the "AEO check" table below (Rank monitoring) currently reads `AEO check = not checked yet` — every logged post has already been checked at least once. New-post publishing (which is what adds rows to that table) remains paused until 2026-12-14, and this run refreshed a service page (`service-creators.html`), not a blog post, so no new row was created either. No live WebSearch citation check was run this run for that reason; nothing was skipped that was due. A live WebSearch for `"tiktok shop affiliate agency" adeptecom` (step 0 competitor/gap check, doubling as an informal citation spot-check for this run's target page) surfaced only third-party agency roundups and vendor blogs (Sociallyin, Advertise Purple, mds.co, Hamster Garage, Darkroom Agency, Influencer Marketing Hub) — no adeptecom.co citation; not logged as a formal row since this page isn't in the blog-post AEO table.
 

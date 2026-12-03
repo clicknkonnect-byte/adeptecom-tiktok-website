@@ -392,3 +392,20 @@ page and is worth its own future H2/FAQ on a buyer-checklist post. A separate
 search on US TikTok Shop affiliate GMV share found sources disagreeing
 sharply (one vendor blog says ~42% of platform GMV, another says 60-70%), so
 no specific percentage was used anywhere on this page.
+
+| 94 | how to vet a tiktok live shopping agency before hiring | commercial | todo |
+| 95 | ask a tiktok live agency if they are a certified tiktok shop partner | commercial | todo |
+
+Rows 94-95 added 2026-12-03 (live research) — sourced while researching this
+run's refresh target (`service-live.html`, target query "tiktok live
+commerce agency," 8 impr/pos 75.6 in GSC, the page's own highest-impression
+query since nothing cleared the 4-40 position band). Buyer-vetting guides for
+LIVE-specialist agencies repeatedly raise two asks distinct from what's
+already on the page: naming the actual operator (not "our team") and asking
+how many other accounts that person runs concurrently, and confirming
+certified TikTok Shop Partner status — both used in this run's new FAQ/H2.
+A separate GMV-trend search found industry reports (Momentum Works data via
+Net Influencer) putting LIVE's share of US TikTok Shop GMV at roughly 8% in
+2026 versus the Shop tab's 51%+ share, used generically in this run's new H2
+to frame why a planned LIVE program matters more as it competes for a
+smaller slice of GMV — not presented as an Adeptecom-specific number.

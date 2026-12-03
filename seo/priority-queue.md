@@ -22,7 +22,7 @@ from the footer "Buyer guides" column and 4+ links from "Related guides" blocks.
 | 8 | blog/best-tiktok-shop-agency-for-ecommerce-brands.html | 166 impr, pos 67.1 | done 2026-11-30 |
 | 9 | blog/tiktok-shop-agency-usa.html | 119 impr, pos 77.2 | done 2026-12-01 |
 | 10 | service-creators.html (strengthen: depth, FAQ, proof, links) | 10 impr, pos 37.7 | done 2026-12-02 |
-| 11 | service-live.html (strengthen) | 11 impr, pos 38 | open |
+| 11 | service-live.html (strengthen) | 11 impr, pos 38 | done 2026-12-03 |
 | 12 | service-ads.html (strengthen) | 3 impr, pos 32 | open |
 | 13 | blog/tiktok-shop-vs-amazon-for-brands.html | 47 impr, pos 19.2 | open |
 | 14 | blog/tiktok-shop-creator-affiliate-commission-rates.html | 41 impr, pos 37.2 | open |
