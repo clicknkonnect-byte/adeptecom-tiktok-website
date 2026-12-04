@@ -409,3 +409,23 @@ Net Influencer) putting LIVE's share of US TikTok Shop GMV at roughly 8% in
 2026 versus the Shop tab's 51%+ share, used generically in this run's new H2
 to frame why a planned LIVE program matters more as it competes for a
 smaller slice of GMV — not presented as an Adeptecom-specific number.
+
+| 96 | what access does a tiktok shop ads agency need from you | commercial | todo |
+| 97 | does a tiktok shop ads agency review creator refund rates or only gmv | commercial | todo |
+
+Rows 96-97 added 2026-12-04 (live research) — sourced while researching this
+run's refresh target (`service-ads.html`; GSC showed zero query rows for the
+page in the last 28 days, so per the playbook's fallback this run worked from
+the page's own main topic instead of a GSC query). A third-party guide
+(Pattern) on running GMV Max through an agency notes the agency needs
+ad-promotion access to the shop, GMV Max authorization, and operator/admin
+access to the ad account — used in this run's new H3 and FAQ. A vendor guide
+(Eva) on vetting ad agencies asks whether the agency reviews creator-level
+performance and refund quality rather than GMV alone, and whether it knows
+when a product isn't ready to scale — also used. A separate search on
+2026 GMV Max/TikTok Shop growth data (Momentum Works, Charm.io, eMarketer)
+found H1 2026 global GMV of ~$50.3B (+92% YoY) and US GMV of ~$11.8B
+(+103% YoY), plus TikTok's own cited 20% GMV uplift from early GMV Max tests
+— none of these were used on the page itself (not directly relevant to the
+access/vetting angle chosen), but are logged here for a future growth- or
+spend-trend post.

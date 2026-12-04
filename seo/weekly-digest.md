@@ -3,6 +3,47 @@
 Appended every Friday (UTC weekday 5) per SEO-PLAYBOOK.md "Ranking levers" #3. Real GSC/GA4 numbers only;
 if a number can't be fetched, that's said explicitly rather than guessed.
 
+## 2026-12-04
+
+**GSC, last 7 days (2026-11-28 to 2026-12-04):** 2 clicks, 307 impressions, average position 46.37 — vs.
+the prior 7 days (2026-11-21 to 2026-11-27): 2 clicks, 357 impressions, average position 51.65. Clicks held
+flat; impressions eased back (−50, about −14%) while average position improved by roughly 5 places,
+consistent with this week's refreshed pages (compliance guide, seller onboarding) picking up impressions
+at better positions while the highest-volume, lowest-position page (`tiktok-shop-agency-usa.html`) pulled
+back from an unusually high prior week.
+
+**Top 3 queries by impressions this week:**
+1. "adeptecom" — 15 impressions, position 1.27 (brand term)
+2. "digital agency for tiktok-first ecommerce brands" — 12 impressions, position 63.3
+3. "tiktok shop ads agency" — 8 impressions, position 86.75 (this run's refresh target's own core term)
+
+**Top 3 pages that gained the most impressions week-over-week:**
+1. `tiktok-shop-compliance-requirements-usa.html` — 2 → 13 impressions (+11)
+2. `tiktok-shop-seller-onboarding-usa.html` — 29 → 39 impressions (+10)
+3. `about.html` — 8 → 18 impressions (+10, tied with #2)
+
+Biggest decliner (not asked for, but contextualizes the average-position move above):
+`tiktok-shop-agency-usa.html` (137 → 100, −37) — still by far the highest-impression page on the site and
+still confirmed "Submitted and indexed" per URL Inspection; reads as normal week-to-week volatility on a
+page sitting at position ~80, not a ranking drop (its own named query held position in this week's pulls).
+
+**GA4, last 7 days (property 555389766):** 28 sessions total — Direct 22, Organic Search 3, Unassigned 2,
+AI Assistant 1. (Referral/Paid Search/Organic Social showed 0 this week.) The 1 AI Assistant session came
+from chatgpt.com landing on `/` (homepage) — no blog or service page picked up an AI-assistant landing this
+week. Form submissions and lead events this week: audit_cta_click 3, contact_whatsapp 1, form_start 1,
+**form_submit 0**, generate_lead 0 — reported honestly as zero, not omitted.
+
+**Pages changed this week:**
+- 2026-11-30 — `blog/best-tiktok-shop-agency-for-ecommerce-brands.html` — new answer-first H2 "Is this a TikTok Shop growth agency, built to scale GMV over time, not just launch it?" for the query "tiktok shop growth agency," matching FAQ.
+- 2026-12-01 — `blog/tiktok-shop-agency-usa.html` — retitled to lead with "TikTok Shop Agency in the USA"; new answer-first H2 "What is a TikTok Shop agency, exactly?", matching FAQ.
+- 2026-12-02 — `service-creators.html` — new answer-first H3 "A TikTok Shop affiliate program agency vs. a general influencer agency", matching FAQ.
+- 2026-12-03 — `service-live.html` — new answer-first H3 "Is a 'TikTok live commerce agency' the same as a TikTok LIVE shopping agency?" for the query "tiktok live commerce agency," matching FAQ.
+- 2026-12-04 — `service-ads.html` — new answer-first H3 "How do you vet a TikTok Shop ads agency before you sign?" (buyer-checklist framing; page had zero GSC query data, so used the playbook's fallback to the page's own main topic), matching FAQ.
+
+No new posts were published this week — new-post publishing stays paused (owner decision 2026-11-16) until
+2026-12-14, so this week was five REFRESH/STRENGTHEN passes (three service-page strengthens plus two blog
+refreshes), not new content volume.
+
 ## 2026-11-27
 
 **GSC, last 7 days (2026-11-21 to 2026-11-27):** 2 clicks, 230 impressions, average position 51.11 — vs.
