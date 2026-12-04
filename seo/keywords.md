@@ -409,3 +409,22 @@ Net Influencer) putting LIVE's share of US TikTok Shop GMV at roughly 8% in
 2026 versus the Shop tab's 51%+ share, used generically in this run's new H2
 to frame why a planned LIVE program matters more as it competes for a
 smaller slice of GMV — not presented as an Adeptecom-specific number.
+
+| 96 | tiktok shop ads agency meta ads mindset red flag | commercial | todo |
+
+Row 96 added 2026-12-04 (live research) — sourced while researching this
+run's refresh target (`service-ads.html`; the page's own page×query GSC pull
+returned zero rows in the last 28 days, so per the playbook's fallback this
+run used the page's own main topic/title keyword rather than a specific
+external query). Multiple vendor vetting-guides describe a distinct red flag
+not yet on this page or in the backlog: an agency that applies a "Meta ads
+mindset" to TikTok Shop — treating Spark Ads like Facebook retargeting,
+briefing creators the way they'd brief influencers for Instagram, and
+measuring results in CPM/CTR rather than GMV and conversion rate — used in
+this run's new H3/FAQ alongside the already-backlogged sub-account-access
+(row 83) and staffing-plan (row 91) angles. A separate GMV-trend search
+confirmed US TikTok Shop GMV grew 103% YoY to $11.8B in H1 2026 (Momentum
+Works, already cited on `best-tiktok-shop-agency-for-ecommerce-brands.html`
+on 2026-11-30) and found average prices fell in 21 of 27 tracked categories
+over the same period — the latter not yet used anywhere on the site and
+worth it for a future "why disciplined ad scaling matters" angle.
