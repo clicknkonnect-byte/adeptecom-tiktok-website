@@ -410,21 +410,22 @@ Net Influencer) putting LIVE's share of US TikTok Shop GMV at roughly 8% in
 to frame why a planned LIVE program matters more as it competes for a
 smaller slice of GMV — not presented as an Adeptecom-specific number.
 
-| 96 | tiktok shop ads agency meta ads mindset red flag | commercial | todo |
+| 96 | what access does a tiktok shop ads agency need from you | commercial | todo |
+| 97 | does a tiktok shop ads agency review creator refund rates or only gmv | commercial | todo |
 
-Row 96 added 2026-12-04 (live research) — sourced while researching this
-run's refresh target (`service-ads.html`; the page's own page×query GSC pull
-returned zero rows in the last 28 days, so per the playbook's fallback this
-run used the page's own main topic/title keyword rather than a specific
-external query). Multiple vendor vetting-guides describe a distinct red flag
-not yet on this page or in the backlog: an agency that applies a "Meta ads
-mindset" to TikTok Shop — treating Spark Ads like Facebook retargeting,
-briefing creators the way they'd brief influencers for Instagram, and
-measuring results in CPM/CTR rather than GMV and conversion rate — used in
-this run's new H3/FAQ alongside the already-backlogged sub-account-access
-(row 83) and staffing-plan (row 91) angles. A separate GMV-trend search
-confirmed US TikTok Shop GMV grew 103% YoY to $11.8B in H1 2026 (Momentum
-Works, already cited on `best-tiktok-shop-agency-for-ecommerce-brands.html`
-on 2026-11-30) and found average prices fell in 21 of 27 tracked categories
-over the same period — the latter not yet used anywhere on the site and
-worth it for a future "why disciplined ad scaling matters" angle.
+Rows 96-97 added 2026-12-04 (live research) — sourced while researching this
+run's refresh target (`service-ads.html`; GSC showed zero query rows for the
+page in the last 28 days, so per the playbook's fallback this run worked from
+the page's own main topic instead of a GSC query). A third-party guide
+(Pattern) on running GMV Max through an agency notes the agency needs
+ad-promotion access to the shop, GMV Max authorization, and operator/admin
+access to the ad account — used in this run's new H3 and FAQ. A vendor guide
+(Eva) on vetting ad agencies asks whether the agency reviews creator-level
+performance and refund quality rather than GMV alone, and whether it knows
+when a product isn't ready to scale — also used. A separate search on
+2026 GMV Max/TikTok Shop growth data (Momentum Works, Charm.io, eMarketer)
+found H1 2026 global GMV of ~$50.3B (+92% YoY) and US GMV of ~$11.8B
+(+103% YoY), plus TikTok's own cited 20% GMV uplift from early GMV Max tests
+— none of these were used on the page itself (not directly relevant to the
+access/vetting angle chosen), but are logged here for a future growth- or
+spend-trend post.
