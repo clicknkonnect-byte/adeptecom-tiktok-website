@@ -3,7 +3,7 @@
 // even if email delivery fails. File: _leads/leads.jsonl (web access is blocked).
 function backup_lead($rec, $sent, $body, $subject, $headers) {
     // Optional second email copy. Put an address between the quotes to enable it.
-    $copy = "";
+    $copy = "bilal@adeptecom.co";
 
     $dir = __DIR__ . "/_leads";
     if (!is_dir($dir)) { @mkdir($dir, 0750, true); }
