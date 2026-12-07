@@ -806,3 +806,11 @@ a.tb:hover{border-color:var(--blue)}
 .pr-list{margin:0 0 10px;padding-left:20px}.pr-list li{margin:7px 0;line-height:1.45}
 .pr-list a,.pr-svc a{color:var(--blue);font-weight:600}
 .pr-svc{margin:6px 0 0;font-size:14.5px;color:var(--muted)}
+
+/* Collapsible extra fields in the contact form */
+.form-more{margin:2px 0 14px;border:1px dashed var(--line-2,#cfd8e3);border-radius:12px;padding:0 14px}
+.form-more summary{cursor:pointer;padding:12px 0;font-weight:600;font-size:14px;color:var(--blue);list-style:none}
+.form-more summary::-webkit-details-marker{display:none}
+.form-more summary::before{content:"+ ";font-weight:800}
+.form-more[open] summary::before{content:"\2013  "}
+.form-more[open]{padding-bottom:4px}

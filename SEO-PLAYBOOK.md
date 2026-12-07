@@ -55,20 +55,25 @@ they're evaluating who to hire, and then actually sending an inquiry via
 
 GSC data (Oct 2026) showed the site's pages ranking at positions 20–80 for buyer
 terms, with several posts already sitting at positions 3–25. Moving existing pages up
-now earns more leads than adding new pages. So the weekly mix is **2 new posts + 3
-refreshes**. Decide the run type from today's weekday in **UTC** (`date -u +%u`):
+now earns more leads than adding new pages. So the weekly mix is **3 refreshes + 1 strengthen + at most 1 new post
+(Tuesdays, from 2026-12-14)**. Decide the run type from today's weekday in **UTC** (`date -u +%u`):
 
-- **Tue (2) / Thu (4) → STRENGTHEN run. New posts are PAUSED until 2026-12-14 (owner decision, 2026-11-16).**
-  The site has 33 posts, several overlapping, and Google has crawled but not indexed the newest ones, so
-  quality beats volume for now. Do NOT publish a new post. Follow the REFRESH procedure below for the next
-  qualifying page (it must differ from the previous run's page). You may also add "Related reading"
+- **Tue (2) → NEW-POST run from 2026-12-14; before that date it is a STRENGTHEN run.** New posts were
+  paused on 2026-11-16 (owner decision) while the site's overlapping content was consolidated. From
+  2026-12-14 publish **at most one new post a week, on Tuesdays**, and only if all of these hold:
+  (a) it passes the overlap check: search existing titles and H2s, and if a post already covers the intent,
+  refresh that post instead; (b) the target is a buyer question or query with real GSC impressions that no
+  existing page owns, or a clear gap seen in the weekly digest; (c) it is a buyer-checklist, comparison or
+  proof-style post, not a generic how-to; (d) it follows steps 0–10 below plus the "Ranking levers" rules
+  (Related guides block with 3 cluster peers + 1 commercial guide, and links added from 3 existing peers).
+  If no topic passes, run a STRENGTHEN pass instead and say so in the commit message.
+- **Thu (4) → STRENGTHEN run (always).** Do NOT publish a new post. Follow the REFRESH procedure below for
+  the next qualifying page (it must differ from the previous run's page). You may also add "Related reading"
   cross-links between posts that cover overlapping topics (the four Amazon posts:
   `tiktok-shop-vs-amazon-for-brands`, `is-tiktok-shop-worth-it-for-established-amazon-brands`,
   `tiktok-shop-for-amazon-sellers-expansion-strategy`, `tiktok-shop-and-amazon-dual-funnel-strategy`),
   each with one sentence saying how it differs from the others. NEVER delete a page or add a redirect
-  without the owner. From 2026-12-14 these days return to NEW-POST runs (steps 0–10), but a new post must
-  pass an overlap check first: search existing titles and H2s, and if a post already covers the intent,
-  refresh it instead.
+  without the owner.
 - **Mon (1) / Wed (3) / Fri (5) → REFRESH run.** Do NOT publish a new post. Instead:
   1. Pull GSC page×query data (last 28 days, `dimensions:["page","query"]`,
      `row_limit:250`, `sc-domain:adeptecom.co`) per step 6b. If GSC is unreachable,

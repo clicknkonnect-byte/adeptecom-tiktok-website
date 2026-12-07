@@ -39,9 +39,9 @@
   }else{counters.forEach(function(el){el.textContent=(el.getAttribute('data-prefix')||'')+el.getAttribute('data-count')+(el.getAttribute('data-suffix')||'');});}
 
   var p=new URLSearchParams(location.search);
-  if(p.get('sent')==='1'){var ok=document.getElementById('okmsg');if(ok){ok.style.display='block';ok.scrollIntoView({behavior:'smooth',block:'center'});}
-    // GA4 lead conversion (fires once per session so a refresh doesn't double-count)
-    try{if(typeof gtag==='function'&&!sessionStorage.getItem('lead_sent')){gtag('event','generate_lead',{event_category:'contact_form',event_label:'audit_request'});sessionStorage.setItem('lead_sent','1');}}catch(e){}}
+  if(p.get('sent')==='1'||p.get('sent')==='2'){var ok=document.getElementById('okmsg');if(ok){ok.style.display='block';ok.scrollIntoView({behavior:'smooth',block:'center'});}
+    // GA4 lead conversion (fires once per session so a refresh doesn't double-count). sent=2 is a silently screened submission: no event.
+    try{if(p.get('sent')==='1'&&typeof gtag==='function'&&!sessionStorage.getItem('lead_sent')){gtag('event','generate_lead',{event_category:'contact_form',event_label:'audit_request'});sessionStorage.setItem('lead_sent','1');}}catch(e){}}
   if(p.get('error')==='1'){var er=document.getElementById('errmsg');if(er){er.style.display='block';}}
 
   var y=document.getElementById('yr'); if(y) y.textContent=new Date().getFullYear();
@@ -172,10 +172,12 @@ var ADS_CONFIG={gads:'',gadsLabel:'',metaPixel:''};
   }catch(e){}
   if(ADS_CONFIG.gads&&typeof gtag==='function'){gtag('config',ADS_CONFIG.gads);}
   if(ADS_CONFIG.metaPixel){!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');fbq('init',ADS_CONFIG.metaPixel);fbq('track','PageView');}
-  if(document.body&&document.body.getAttribute('data-page')==='thanks'){
+  if(document.body&&document.body.getAttribute('data-page')==='thanks'&&!/[?&]x=1/.test(location.search)){
     try{if(!sessionStorage.getItem('lp_lead')){sessionStorage.setItem('lp_lead','1');
       if(typeof gtag==='function'){gtag('event','generate_lead',{event_category:'ad_landing',event_label:'free_audit_lp'});
         if(ADS_CONFIG.gads&&ADS_CONFIG.gadsLabel){gtag('event','conversion',{send_to:ADS_CONFIG.gads+'/'+ADS_CONFIG.gadsLabel});}}
       if(window.fbq){fbq('track','Lead');}}}catch(e){}
   }
 })();
+/* Spam screen: report how long the page was open when a contact form is submitted (read by contact.php). */
+(function(){var t0=Date.now();document.addEventListener('submit',function(e){var f=e.target;if(!f||!f.matches||!f.matches('form[action="contact.php"]'))return;var i=f.querySelector('input[name="_el"]');if(!i){i=document.createElement('input');i.type='hidden';i.name='_el';f.appendChild(i);}i.value=String(Date.now()-t0);},true);})();

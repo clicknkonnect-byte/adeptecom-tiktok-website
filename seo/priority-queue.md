@@ -27,6 +27,16 @@ from the footer "Buyer guides" column and 4+ links from "Related guides" blocks.
 | 13 | blog/tiktok-shop-vs-amazon-for-brands.html | 47 impr, pos 19.2 | done 2026-12-07 |
 | 14 | blog/tiktok-shop-creator-affiliate-commission-rates.html | 41 impr, pos 37.2 | open |
 | 15 | service-setup.html (strengthen) | 5 impr, pos 8.6 | open |
+| 16 | index.html (homepage: add buyer-intent FAQ or proof content BELOW the hero only; do not change the hero design or CTAs) | 97 impr, pos 19 | open |
+| 17 | blog/tiktok-shop-ai-automation.html | 62 impr, pos 52 | open |
+| 18 | about.html (strengthen founder/process/proof with verifiable facts only; no new numbers) | 28 impr, pos 9.2 | open |
+| 19 | service-listings.html (strengthen) | no data yet | open |
+| 20 | service-ai-research.html (strengthen) | no data yet | open |
+| 21 | blog/tiktok-shop-listing-optimization.html | 8 impr, pos 54 | open |
+| 22 | blog/tiktok-shop-for-beauty-brands.html | 8 impr, pos 43 | open |
+| 23 | blog/how-to-scale-tiktok-shop-sales.html (after its cooldown) | 11 impr, pos 40 | open |
+| 24 | blog/tiktok-shop-seller-onboarding-usa.html (after its cooldown) | 52 impr, pos 27.7 | open |
+| 25 | blog/is-tiktok-shop-worth-it-for-established-amazon-brands.html | 6 impr, pos 7.7 | open |
 
 Already refreshed recently (skip until their cooldown ends): how-to-scale-tiktok-shop-sales (2026-11-17),
 tiktok-shop-seller-onboarding-usa (2026-11-18), how-much-does-a-tiktok-shop-agency-cost (restored 2026-11-16).

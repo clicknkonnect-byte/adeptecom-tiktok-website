@@ -14,11 +14,26 @@ $src=clean("src"); $revenue=clean("revenue"); $tts=clean("tts");
 $utm=array(); foreach(array("utm_source","utm_medium","utm_campaign","utm_term","utm_content","gclid","fbclid","landing") as $k){ $v=clean($k); if($v!==""){ $utm[]=str_pad($k.":",14).$v; } }
 $isLP = ($src==="lp");
 $back = $isLP ? "free-audit.html" : "index.html";
-if ($isLP && $message==="") { $message="(no message)"; }
+if ($message==="") { $message="(no message)"; }
 
-if ($name==="" || $email==="" || $message==="" || !filter_var($email, FILTER_VALIDATE_EMAIL)) {
+if ($name==="" || $email==="" || !filter_var($email, FILTER_VALIDATE_EMAIL)) {
     header("Location: $back?error=1".($isLP ? "#form" : "#contact")); exit;
 }
+
+// Spam screen. Real visitors' browsers report how long the page was open (_el, set by main.js).
+// Bots that post straight to this file send nothing, so they are dropped silently and logged.
+$el = (int)clean("_el");
+if ($el < 1200) {
+    try {
+        require_once __DIR__ . "/lead-backup.php";
+        backup_spam(array("src"=>($isLP ? "ad-landing" : "site"), "name"=>$name, "email"=>$email, "brand"=>$brand, "message"=>$message, "reason"=>"no-js-or-too-fast", "el"=>$el));
+    } catch (Throwable $e) { }
+    header($isLP ? "Location: thanks.html?x=1" : "Location: index.html?sent=2#contact");
+    exit;
+}
+// Browser-submitted but spammy pitches still arrive, tagged so you can filter them.
+$flag = "";
+if (preg_match('~(free trial|targeted visitors|vantovo|alexa, and siri|voice-based|share our available packages|visitors a day|partner sites)~i', $message) || preg_match_all('~https?://|www\.~i', $message) >= 2) { $flag = "[Likely spam] "; }
 
 $body  = "New TikTok Shop enquiry from the Adeptecom website\n";
 $body .= "----------------------------------------\n";
@@ -40,6 +55,7 @@ $headers .= "Reply-To: $hname <$email>\r\n";
 $headers .= "Content-Type: text/plain; charset=UTF-8\r\n";
 
 if ($isLP) { $subject = "[AD LEAD] ".$subject; }
+$subject = $flag . $subject;
 $sent = @mail($to, $subject, $body, $headers);
 try {
     require_once __DIR__ . "/lead-backup.php";
