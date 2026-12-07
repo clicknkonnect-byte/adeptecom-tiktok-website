@@ -24,7 +24,7 @@ from the footer "Buyer guides" column and 4+ links from "Related guides" blocks.
 | 10 | service-creators.html (strengthen: depth, FAQ, proof, links) | 10 impr, pos 37.7 | done 2026-12-02 |
 | 11 | service-live.html (strengthen) | 11 impr, pos 38 | done 2026-12-03 |
 | 12 | service-ads.html (strengthen) | 3 impr, pos 32 | done 2026-12-04 |
-| 13 | blog/tiktok-shop-vs-amazon-for-brands.html | 47 impr, pos 19.2 | open |
+| 13 | blog/tiktok-shop-vs-amazon-for-brands.html | 47 impr, pos 19.2 | done 2026-12-07 |
 | 14 | blog/tiktok-shop-creator-affiliate-commission-rates.html | 41 impr, pos 37.2 | open |
 | 15 | service-setup.html (strengthen) | 5 impr, pos 8.6 | open |
 
