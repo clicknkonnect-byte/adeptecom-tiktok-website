@@ -429,3 +429,22 @@ found H1 2026 global GMV of ~$50.3B (+92% YoY) and US GMV of ~$11.8B
 — none of these were used on the page itself (not directly relevant to the
 access/vetting angle chosen), but are logged here for a future growth- or
 spend-trend post.
+
+| 98 | what is the tiktok shop ads commission rate vs standard commission | commercial | todo |
+| 99 | does tiktok shop commission get clawed back on returns | informational | todo |
+
+Rows 98-99 added 2026-12-08 (live research) — sourced while researching this
+run's STRENGTHEN target (`tiktok-shop-creator-affiliate-commission-rates.html`,
+priority-queue row #14; the page's own page×query GSC data had no query at
+5+ impressions, so per the playbook's fallback this run worked from a content
+gap on the page's own topic instead of a GSC-sourced query). TikTok's own
+Seller Center / Ads help documentation describes a separate Shop Ads
+commission rate that only applies when a creator's affiliate video runs in a
+paid Spark Ad or GMV Max campaign, required to be at least one-third of the
+standard rate (example given: 15% standard / 5% Shop Ads) — this was a clear
+content gap on the page (never mentioned) and became this run's new H2 #8
+and FAQ entry. The page's own GSC data already showed one low-impression hit
+on "shop ads commission tiktok," confirming real search interest in the
+exact gap found. Row 99 is a related angle (the returns-clawback mechanic,
+already covered on the page in H2 #4) noted for a future refresh if a
+dedicated FAQ is ever warranted.
