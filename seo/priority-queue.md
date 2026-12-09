@@ -26,7 +26,7 @@ from the footer "Buyer guides" column and 4+ links from "Related guides" blocks.
 | 12 | service-ads.html (strengthen) | 3 impr, pos 32 | done 2026-12-04 |
 | 13 | blog/tiktok-shop-vs-amazon-for-brands.html | 47 impr, pos 19.2 | done 2026-12-07 |
 | 14 | blog/tiktok-shop-creator-affiliate-commission-rates.html | 41 impr, pos 37.2 | done 2026-12-08 |
-| 15 | service-setup.html (strengthen) | 5 impr, pos 8.6 | open |
+| 15 | service-setup.html (strengthen) | 5 impr, pos 8.6 | done 2026-12-09 |
 | 16 | index.html (homepage: add buyer-intent FAQ or proof content BELOW the hero only; do not change the hero design or CTAs) | 97 impr, pos 19 | open |
 | 17 | blog/tiktok-shop-ai-automation.html | 62 impr, pos 52 | open |
 | 18 | about.html (strengthen founder/process/proof with verifiable facts only; no new numbers) | 28 impr, pos 9.2 | open |

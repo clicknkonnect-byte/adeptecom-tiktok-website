@@ -448,3 +448,22 @@ on "shop ads commission tiktok," confirming real search interest in the
 exact gap found. Row 99 is a related angle (the returns-clawback mechanic,
 already covered on the page in H2 #4) noted for a future refresh if a
 dedicated FAQ is ever warranted.
+
+| 100 | who owns the tiktok shop seller account after agency setup | commercial | todo |
+| 101 | why is my tiktok shop category application rejected | informational | todo |
+| 102 | how to vet a tiktok shop setup agency before you sign | commercial | todo |
+
+Rows 100-102 added 2026-12-09 (live research) — sourced while researching
+this run's REFRESH target (`service-setup.html`, priority-queue row #15; GSC
+page×query data returned only one query at 1 impression, well under the 5+
+threshold, so per the playbook's fallback this run worked from the page's
+own main topic/H1 instead of a GSC-sourced query). A vendor blog (nvinc.com)
+on rejected TikTok Shop applications warns that firing a setup agency doesn't
+transfer account ownership if the agency's own representative stayed on the
+account — used as the lead point in this run's new "vet a setup agency"
+H3/FAQ. A trade article (ppc.land) on TikTok's category-qualification
+framework confirms only one application per category can be under review at
+a time, so an incomplete or rejected submission costs a full review cycle —
+also used. Neither added a new number or stat to the page; both are
+qualitative buyer-vetting points, not figures, so no "public reporting"
+attribution was needed.
