@@ -467,3 +467,23 @@ a time, so an incomplete or rejected submission costs a full review cycle —
 also used. Neither added a new number or stat to the page; both are
 qualitative buyer-vetting points, not figures, so no "public reporting"
 attribution was needed.
+
+| 103 | tiktok shop agency red flags to avoid | commercial | todo |
+| 104 | tiktok shop us social commerce market share 2026 | informational | todo |
+
+Rows 103-104 added 2026-12-10 (live research) — sourced while researching
+this run's STRENGTHEN target (`index.html` homepage, priority-queue row #16;
+the homepage's page×query data was entirely brand-term typos, so per the
+playbook's fallback this run worked from the page's own buyer-vetting theme
+instead of a GSC-sourced query). Row 103: agency-vetting guides (5WPR,
+Darkroom Agency, mds.co) converge on a consistent red-flag list — guaranteed
+GMV/virality, asking for seller-account login instead of sub-account access,
+vague/unnamed creator claims, and identical creative briefs reused across
+unrelated industries — used in this run's new homepage FAQ and a strong
+candidate for its own dedicated buyer-checklist post later. Row 104: Momentum
+Works H1 2026 data (via a live WebSearch this run) puts US TikTok Shop GMV at
+roughly $11.8B, +103% YoY, with the US retaking the top-market spot from
+Indonesia, and a separate source puts TikTok Shop's 2025 share of US social
+commerce sales at 18.2% — not used on the homepage this run (the FAQ
+additions stayed on agency-vetting, not market-share framing) but flagged as
+a grounded, attributable stat for a future growth/category post.
