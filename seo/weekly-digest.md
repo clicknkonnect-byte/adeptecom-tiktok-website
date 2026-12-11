@@ -3,6 +3,46 @@
 Appended every Friday (UTC weekday 5) per SEO-PLAYBOOK.md "Ranking levers" #3. Real GSC/GA4 numbers only;
 if a number can't be fetched, that's said explicitly rather than guessed.
 
+## 2026-12-11
+
+**GSC, last 7 days (2026-12-05 to 2026-12-11):** 1 click, 297 impressions, average position 45.72 — vs.
+the prior 7 days (2026-11-28 to 2026-12-04): 2 clicks, 426 impressions, average position 46.74. Both
+clicks and impressions eased back (impressions −129, about −30%) while average position held roughly flat
+(≈1 place better); the pullback is broad-based rather than tied to any single refreshed page — see below.
+
+**Top 3 queries by impressions this week:**
+1. "tiktok shop agency" — 32 impressions, position 68.66
+2. "depotheapcom" — 13 impressions, position 63.77 (brand-term typo/garbled variant)
+3. "digital agency for tiktok-first ecommerce brands" — 10 impressions, position 63.2
+
+**Top pages by week-over-week impressions:** this week's top-25 pull showed no page with a clear increase —
+every page present in both weeks' top-25 lists declined or held flat (`tiktok-shop-agency-usa.html` 135 → 73,
+`best-tiktok-shop-agency-for-ecommerce-brands.html` 49 → 38, `tiktok-shop-ai-automation.html` 40 → 28,
+`about.html` 21 → 13, `tiktok-shop-agency-flat-fee-vs-percentage-of-gmv.html` 13 → 6,
+`tiktok-shop-agency-retainer-vs-commission-pricing.html` 9 → 5, `how-much-does-a-tiktok-shop-agency-cost.html`
+held at 5). The closest thing to a gainer was `is-tiktok-shop-worth-it-for-established-amazon-brands.html`,
+which appeared in this week's top 25 at 4 impressions but wasn't visible in last week's top-25 cutoff (so its
+prior-week number isn't known precisely — reported honestly rather than guessed). Several pages that were in
+last week's top 25 (`tiktok-shop-seller-onboarding-usa.html` 46, `tiktok-spark-ads-agency.html` 7,
+`tiktok-shop-returns-and-account-health.html` 6) dropped out of this week's top 25 entirely, consistent with
+the broad pullback in the total above rather than a page-specific issue.
+
+**GA4, last 7 days (property 555389766):** 34 sessions total — Direct 25, Organic Search 4, AI Assistant 1,
+Organic Social 1, Paid Search 1, Referral 1, Unassigned 1. The 1 AI Assistant session came from chatgpt.com
+landing on `/` (homepage). Form submissions and lead events this week: audit_cta_click 2, contact_whatsapp 1,
+**form_submit 0**, **generate_lead 0** — reported honestly as zero, not omitted.
+
+**Pages changed this week (5 runs, Mon-Fri):**
+- 2026-12-07 — `blog/tiktok-shop-vs-amazon-for-brands.html` — new answer-first H2 "Which platform earns more repeat purchases?" for the query "tiktok shop repeat purchase rate vs amazon," matching FAQ.
+- 2026-12-08 — `blog/tiktok-shop-creator-affiliate-commission-rates.html` — new answer-first H2 "What's the TikTok Shop Ads commission rate, and how is it different?", matching FAQ.
+- 2026-12-09 — `service-setup.html` — added the missing deep-content section (`svc-deep`), buyer-vetting H3 "How do you vet a TikTok Shop setup agency before you sign?", matching FAQ.
+- 2026-12-10 — `index.html` (homepage, below the hero only) — 3 new buyer-checklist FAQ Q&As added to the homepage FAQ section.
+- 2026-12-11 — `blog/tiktok-shop-ai-automation.html` — retitled to lead with its own top query ("TikTok Shop Automation in 2026: What to Automate with AI"); new answer-first H2 "What is TikTok Shop automation, and should you automate your listings?", matching FAQ.
+
+No new posts were published this week — new-post publishing stays paused (owner decision 2026-11-16) until
+2026-12-14, so this week was five REFRESH/STRENGTHEN passes (three blog refreshes, one service-page refresh,
+and one homepage strengthen), not new content volume.
+
 ## 2026-12-04
 
 **GSC, last 7 days (2026-11-28 to 2026-12-04):** 2 clicks, 307 impressions, average position 46.37 — vs.

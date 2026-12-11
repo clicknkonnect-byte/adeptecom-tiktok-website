@@ -487,3 +487,20 @@ Indonesia, and a separate source puts TikTok Shop's 2025 share of US social
 commerce sales at 18.2% — not used on the homepage this run (the FAQ
 additions stayed on agency-vetting, not market-share framing) but flagged as
 a grounded, attributable stat for a future growth/category post.
+
+| 105 | tiktok shop seller ai agents 2026 | informational | todo |
+| 106 | tiktok shop gmv max pro | commercial | todo |
+
+Rows 105-106 added 2026-12-11 (live research) — sourced while researching
+this run's REFRESH target (`blog/tiktok-shop-ai-automation.html`,
+priority-queue row #17). Trade-press coverage (PPC Land, MediaPost) describes
+TikTok rebranding its Seller Center AI agents under one "Seller AI" name
+(covering products, content, campaigns) and a five-agent "AI Homepage"
+dashboard in beta for select US local-to-local sellers since 2026-04-09,
+desktop-only. TikTok's own ads blog (4Q26 product update) also names "GMV Max
+Pro," a tier with more control over total costs, alongside a June 2026 GMV
+Max Creative Exploration upgrade. Not used in this run's refresh (the new
+section targeted the page's two GSC queries — broad "tiktok shop automation"
+and "automate your tiktok shop product listings" — rather than the Seller AI
+rebrand), flagged for a future refresh of this page or a dedicated post once
+the beta broadens past local-to-local sellers.
