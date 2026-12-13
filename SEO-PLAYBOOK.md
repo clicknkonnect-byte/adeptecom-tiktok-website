@@ -330,6 +330,7 @@ and the run stalled waiting for approval. To prevent that:
   final commit is still one commit from the main thread after everything merges back.
 
 ## Guardrails
+- **Approved positioning claim (owner-confirmed 2026-12-13):** Adeptecom is an official TikTok Shop partner agency providing A-to-Z TikTok Shop management and affiliate network management, from short videos to LIVE and ads. Use this wording. Do not claim any specific tier, badge, certification, or program name beyond it, do not use the TikTok logo, and do not describe TikTok as a client or endorser.
 - **Do not remove** the `post-related` blocks, the footer "Buyer guides" column, or `seo/priority-queue.md` rows (mark done instead).
 - **Asset versioning:** every page links `assets/css/style.css?v=<ver>` and `assets/js/main.js?v=<ver>`. Copy the exact version string from the seed post. If a run ever edits style.css or main.js, bump the version on ALL pages in the same commit (the server caches these files for 30 days).
 - **Paid-ads pages are off-limits:** never edit, link to from blog posts, or add to `sitemap.xml` / `llms.txt` the pages `free-audit.html` (ad landing page, noindex) and `thanks.html` (conversion page, noindex). Never edit `privacy.html` or the paid-ads block at the bottom of `assets/js/main.js`.
