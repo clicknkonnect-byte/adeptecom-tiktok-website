@@ -16,7 +16,7 @@ submit (bot-detection & login required, per Adeptecom policy).
 | Trustpilot | https://business.trustpilot.com | HIGH (reviews + rich results) | todo |
 | LinkedIn Company Page | https://www.linkedin.com/company | HIGH | todo |
 | Crunchbase | https://www.crunchbase.com | MED | todo |
-| TikTok Shop Partner directory | https://partner.tiktokshop.com | HIGH (category authority) | todo |
+| TikTok Shop Partner directory | https://seller-us.tiktok.com/services/market/tsp/company-detail/7494944624436282819 | HIGH (category authority) | done (listed; confirmed by owner 2026-12-14) |
 
 Notes: consistent NAP (Name, Address, Phone) across all: Adeptecom, 343 Paseo Nuevo St,
 Sacramento, CA 95838, USA. Use adnan@adeptecom.co and the WhatsApp number.

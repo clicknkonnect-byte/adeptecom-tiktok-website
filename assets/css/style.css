@@ -814,3 +814,6 @@ a.tb:hover{border-color:var(--blue)}
 .form-more summary::before{content:"+ ";font-weight:800}
 .form-more[open] summary::before{content:"\2013  "}
 .form-more[open]{padding-bottom:4px}
+
+/* proof tiles that auto-fit when there are 5 */
+.lp3-verify--auto{grid-template-columns:repeat(auto-fit,minmax(150px,1fr))}
