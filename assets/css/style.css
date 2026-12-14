@@ -817,3 +817,7 @@ a.tb:hover{border-color:var(--blue)}
 
 /* proof tiles that auto-fit when there are 5 */
 .lp3-verify--auto{grid-template-columns:repeat(auto-fit,minmax(150px,1fr))}
+
+/* link inside a process step */
+.step-link{display:inline-block;margin-top:12px;font-weight:600;font-size:14px;color:#fff;text-decoration:none;border-bottom:1px solid rgba(255,255,255,.55);padding-bottom:1px}
+.step-link:hover{border-bottom-color:#fff}

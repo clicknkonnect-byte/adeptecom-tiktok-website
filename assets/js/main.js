@@ -181,3 +181,7 @@ var ADS_CONFIG={gads:'',gadsLabel:'',metaPixel:''};
 })();
 /* Spam screen: report how long the page was open when a contact form is submitted (read by contact.php). */
 (function(){var t0=Date.now();document.addEventListener('submit',function(e){var f=e.target;if(!f||!f.matches||!f.matches('form[action="contact.php"]'))return;var i=f.querySelector('input[name="_el"]');if(!i){i=document.createElement('input');i.type='hidden';i.name='_el';f.appendChild(i);}i.value=String(Date.now()-t0);},true);})();
+
+/* AI audit app link clicks */
+document.addEventListener('click',function(e){var a=e.target&&e.target.closest?e.target.closest('a[href*="app.adeptecom.co"]'):null;
+  if(a&&typeof gtag==='function'){try{var m=/utm_content=([a-z_]+)/.exec(a.href);gtag('event','audit_app_click',{event_category:'lead',event_label:m?m[1]:'app_link'});}catch(err){}}},{passive:true});

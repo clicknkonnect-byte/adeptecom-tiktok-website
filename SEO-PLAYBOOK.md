@@ -345,3 +345,7 @@ and the run stalled waiting for approval. To prevent that:
   not from writing more posts in one sitting.)
 - Do not touch `contact.php` (recipient or logic), `lead-backup.php`, the `_leads/` folder, `.htaccess`, the IndexNow key file `8a668baa564b0ef424b1793cfeea686c.txt`, pricing, or the address.
 - If unsure, prefer smaller, correct changes over large risky ones.
+
+
+## AI audit app (owner-added 2026-12-14)
+The owner runs a free, read-only AI audit app at https://app.adeptecom.co/ where a TikTok Shop owner connects their shop and gets an audit. It is linked (with utm_campaign=ai_audit and a utm_content per placement; clicks fire GA4 `audit_app_click`) from the homepage "How we work" section, the AI research service page process, and the footer of the 40 main pages. When a new post or page describes how the audit works, link it the same way. Do not invent app features or numbers: only say what the app's own page says (free, read-only, about a minute, shop owner approves, listings/pricing/orders/affiliate/ads areas, scores, fix list, PDF report).
