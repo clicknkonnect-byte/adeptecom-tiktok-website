@@ -490,6 +490,18 @@ a grounded, attributable stat for a future growth/category post.
 
 | 105 | tiktok shop seller ai agents 2026 | informational | todo |
 | 106 | tiktok shop gmv max pro | commercial | todo |
+| 107 | operator-led tiktok shop agency vs reseller | commercial | todo |
+
+Row 107 added 2026-12-14 (live research) — sourced while researching this
+run's REFRESH target (`about.html`, priority-queue row #18). Agency-vetting
+guides frame the distinction as: an operator can walk a brand from product
+selection through creator brief to final GMV and profit, including
+logistics, compliance, and payouts, while a creative vendor or reseller
+keeps steering the conversation back to content style when asked about
+order flow or payouts. Not used as a new post this run (about.html isn't a
+blog post and the Q4 one-post-per-run unit of work wasn't due today); the
+framing was used directly in about.html's new "What 'operator-led' actually
+means" section instead. Flagged as a possible future buyer-checklist post.
 
 Rows 105-106 added 2026-12-11 (live research) — sourced while researching
 this run's REFRESH target (`blog/tiktok-shop-ai-automation.html`,
