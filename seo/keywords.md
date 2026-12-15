@@ -516,3 +516,29 @@ section targeted the page's two GSC queries — broad "tiktok shop automation"
 and "automate your tiktok shop product listings" — rather than the Seller AI
 rebrand), flagged for a future refresh of this page or a dedicated post once
 the beta broadens past local-to-local sellers.
+
+| 108 | how to vet a tiktok shop listing optimization service before you sign | commercial | done 2026-12-15 |
+| 109 | tiktok shop affiliate program agency vs general influencer marketing agency | commercial | todo |
+| 110 | tiktok live shopping gmv share of us tiktok shop sales 2026 | informational | todo |
+
+Rows 108-110 added 2026-12-15 (live research) — sourced while this run
+evaluated 2026-12-15's first NEW-POST-eligible Tuesday. Row 108 is this
+run's actual STRENGTHEN target on `service-listings.html` (see
+`seo/rank-log.md` 2026-12-15 entries): third-party vendor guides converge on
+title length/structure, complete attributes, and TikTok's own
+listing-quality tiers (title, 5+ images above 600x600px, description over
+80 characters, complete attributes) as the buyer-checklist angle, which this
+run's new section used, attributed in words to public reporting. Row 109
+("affiliate program agency vs. general influencer marketing agency") was
+this run's leading NEW-POST candidate — a clear, well-differentiated
+comparison angle (scope: seller-side TikTok Shop affiliate program
+management vs. creator-content/brand-deal booking; payment model: commission
+on sales vs. flat fee for content) — but it failed to clear condition (b)
+(no real GSC impressions on an un-owned query; "tiktok shop affiliate
+program agency" itself already has impressions but is owned by
+`service-creators.html`). Flagged for a future Tuesday if GSC shows a
+qualifying unowned query or a weekly-digest gap points to it. Row 110 notes
+Momentum Works' H1 2026 figure that TikTok Shop LIVE's share of attributed
+US GMV fell from 14% (H1 2025) to 8.2% even as total US GMV roughly doubled
+— a useful, sourced data point for a future LIVE-cluster post, not used
+anywhere on the site this run (no specific percentage was added to any page).
