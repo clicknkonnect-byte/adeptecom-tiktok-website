@@ -229,7 +229,7 @@ tools for auto-editing, subtitles, and script/title generation (CapCut-style
 and vendor tools like EchoTik) are frequently searched as a distinct
 "which tools" query separate from the strategy-level automation topic.
 
-| 71 | tiktok shop account health rating (ahr) explained | informational | todo |
+| 71 | tiktok shop account health rating (ahr) explained | informational | done 2026-12-16 |
 | 72 | tiktok shop performance score vs account health rating | informational | todo |
 | 73 | tiktok shop seller-fault return rate benchmark | informational | todo |
 
@@ -542,3 +542,25 @@ Momentum Works' H1 2026 figure that TikTok Shop LIVE's share of attributed
 US GMV fell from 14% (H1 2025) to 8.2% even as total US GMV roughly doubled
 — a useful, sourced data point for a future LIVE-cluster post, not used
 anywhere on the site this run (no specific percentage was added to any page).
+
+| 111 | tiktok shop ai audit service | commercial | done 2026-12-16 |
+| 112 | tiktok shop voice of customer tool no appeal process | informational | todo |
+| 113 | tiktok shop ai voice livestream ban affects account health score | informational | todo |
+
+Rows 111-113 added 2026-12-16 (live research) — sourced while researching
+this run's STRENGTHEN target (`service-ai-research.html`, priority-queue row
+#20; GSC showed no page×query rows for this page, so per the playbook's
+fallback this run worked from the page's own main topic). Row 111 is this
+run's own target query, used to front-load the page's title/meta and drove
+the new "Account Health Rating" section; it also resolves row #71 ("tiktok
+shop account health rating (ahr) explained"), which this run's new section
+substantively covers and marks done. Row 112: a third-party guide describes
+TikTok's Voice of Customer tool (under Account Health) as currently offering
+no appeal process for sellers who disagree with a VoC diagnosis, directing
+them instead to their account manager — not used on the page this run (too
+narrow/unverifiable for a service page), flagged for a future compliance
+post. Row 113: TikTok's mid-2026 ban on AI voices and still images in LIVE
+commerce streams is reported to count against the Account Health Rating —
+also not used this run (the page's new section stayed on the AHR basics
+rather than the livestream-specific rule), flagged for the LIVE-cluster or a
+future compliance refresh.
