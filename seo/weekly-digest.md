@@ -3,6 +3,48 @@
 Appended every Friday (UTC weekday 5) per SEO-PLAYBOOK.md "Ranking levers" #3. Real GSC/GA4 numbers only;
 if a number can't be fetched, that's said explicitly rather than guessed.
 
+## 2026-12-18
+
+**GSC, last 7 days (2026-12-12 to 2026-12-18):** 1 click, 249 impressions, average position 48.80 — vs.
+the prior 7 days (2026-12-05 to 2026-12-11): 2 clicks, 385 impressions, average position 46.58. Both
+clicks and impressions eased back (impressions −136, about −35%) while average position held roughly flat
+(≈2 places worse); the pullback is broad-based across the site's highest-volume pages rather than tied to
+any single refreshed page — see below.
+
+**Top 3 queries by impressions this week:**
+1. "adeptecom" — 19 impressions, position 1.53 (brand term)
+2. "best tiktok shop agency for dtc brands" — 7 impressions, position 75
+3. "automate your tiktok shop product listings" — 4 impressions, position 65.5
+
+**Top 3 pages that gained the most impressions week-over-week:** only one page showed a clear, reliable
+gain among pages present in both weeks' top-25 pulls — `tiktok-shop-ai-automation.html` (37 → 51
+impressions, +14), continuing the momentum from its 2026-12-11 refresh. The legacy `http://adeptecom.co/`
+homepage variant also edged up (24 → 28, +4). No third page showed a reliable gain: several posts appeared
+in this week's top 25 that weren't visible in last week's cutoff (`tiktok-shop-seller-onboarding-usa.html`
+18 impr, `tiktok-shop-returns-and-account-health.html` 7, `service-setup.html` 7) but their prior-week
+numbers aren't known precisely, so they're reported as new appearances, not ranked gainers. Pages that
+pulled back this week: `tiktok-shop-agency-usa.html` (104 → 73), `best-tiktok-shop-agency-for-ecommerce-brands.html`
+(46 → 25), `tiktok-shop-compliance-requirements-usa.html` (21 → 8), `about.html` (15 → 6).
+
+**GA4, last 7 days (property 555389766):** 51 sessions total — Direct 42, Organic Search 3, Paid Search 3,
+AI Assistant 2, Organic Social 1. The 2 AI Assistant sessions are not broken out by source in this pull (see
+note below). Form submissions and lead events this week: audit_cta_click 5, contact_whatsapp 2,
+audit_app_click 2, **form_submit 0**, **generate_lead 0** — reported honestly as zero, not omitted (the
+eventName report returned only 9 distinct event types for the week and neither form_submit nor
+generate_lead was among them).
+
+**Pages changed this week:**
+- 2026-12-14 — `about.html` — new answer-first H2 "What 'operator-led' actually means," new FAQ section, TSP-listing links/schema.
+- 2026-12-15 — `service-listings.html` — US-spelling fix, added `svc-deep` section + buyer-vetting H3, matching FAQ.
+- 2026-12-16 — `service-ai-research.html` — new "Account Health Rating" section for "tiktok shop ai audit service," matching FAQ.
+- **2026-12-17 (Thu, STRENGTHEN day) — no commit found.** The playbook requires a STRENGTHEN run every Thursday without exception; `git log` shows no SEO commit dated 2026-12-17, so this run either didn't fire or failed before pushing. This is flagged here honestly rather than silently skipped — worth checking the scheduled trigger's run history for that day.
+- 2026-12-18 — `blog/tiktok-shop-listing-optimization.html` (this run) — new answer-first H2 "What does TikTok Shop product listing optimization actually involve?" for the query "tiktok shop product listing optimization," matching FAQ, plus 2 new inbound in-article links from cluster peers to bring the page above the 4-link minimum.
+
+Four SEO commits landed this week instead of the usual five — Thursday's STRENGTHEN run appears to have been
+missed (see above). New-post publishing resumed 2026-12-14 (one new post/week, Tuesdays), but the one Tuesday
+since then (2026-12-15) fell back to STRENGTHEN per the playbook's own overlap-check conditions, so no new post
+was published this week either.
+
 ## 2026-12-11
 
 **GSC, last 7 days (2026-12-05 to 2026-12-11):** 1 click, 297 impressions, average position 45.72 — vs.

@@ -546,6 +546,26 @@ anywhere on the site this run (no specific percentage was added to any page).
 | 111 | tiktok shop ai audit service | commercial | done 2026-12-16 |
 | 112 | tiktok shop voice of customer tool no appeal process | informational | todo |
 | 113 | tiktok shop ai voice livestream ban affects account health score | informational | todo |
+| 114 | tiktok shop product listing optimization | informational | done 2026-12-18 |
+| 115 | tiktok shop listing score completeness accuracy conversion compliance | informational | todo |
+| 116 | tiktok shop product listing mistakes to avoid | informational | todo |
+
+Rows 114-116 added 2026-12-18 (live research for this run's REFRESH target,
+`blog/tiktok-shop-listing-optimization.html`, priority-queue row #21). GSC's
+page×query data for this page showed only two low-volume rows under the
+5-impression threshold ("tiktok shop product listing optimization", 4 impr,
+pos 61; "product optimization for tiktok shop", 2 impr, pos 60.5); per the
+playbook's fallback ("refresh the page with the most impressions overall for
+its own main query") row 114 — the higher-impression of the two and closest
+match to the page's own main topic — was used to drive a new answer-first H2
+and FAQ item. Row 115 reflects a vendor-guide claim (not TikTok's own
+published docs) that TikTok scores listings on completeness, accuracy,
+conversion performance, and compliance; this was used on the page this run,
+attributed in words to "public reporting on TikTok's seller guidance" per the
+no-invented-numbers rule (it's a qualitative claim, not a number). Row 116
+(common listing mistakes: recycled Amazon photos/titles, thin attributes,
+watermarked images) is a related angle for a future refresh, not used this
+run to avoid overloading one answer-first section.
 
 Rows 111-113 added 2026-12-16 (live research) — sourced while researching
 this run's STRENGTHEN target (`service-ai-research.html`, priority-queue row
