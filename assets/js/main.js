@@ -162,7 +162,7 @@ document.addEventListener('click',function(e){var a=e.target&&e.target.closest?e
    gads      = Google Ads tag ID, e.g. 'AW-123456789'
    gadsLabel = Google Ads conversion label for the lead action
    metaPixel = Meta (Facebook) Pixel ID, e.g. '123456789012345' */
-var ADS_CONFIG={gads:'',gadsLabel:'',metaPixel:''};
+var ADS_CONFIG={gads:'AW-18299374699',gadsLabel:'8x6dCKWv-NAdEOuY6ZVE',metaPixel:''};
 (function(){
   var K=['utm_source','utm_medium','utm_campaign','utm_term','utm_content','gclid','fbclid'];
   try{var q=new URLSearchParams(location.search),st=JSON.parse(localStorage.getItem('ad_attr')||'{}'),hit=false;
