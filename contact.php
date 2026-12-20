@@ -1,5 +1,5 @@
 <?php
-$to      = "adnan@adeptecom.co";
+$to      = "bilal@adeptecom.co";
 $subject = "Free TikTok Shop audit request from adeptecom.co";
 
 if ($_SERVER["REQUEST_METHOD"] !== "POST") { header("Location: index.html"); exit; }
@@ -49,7 +49,7 @@ if (count($utm)) { $body .= "---- Source ----\n".implode("\n",$utm)."\n"; }
 $body .= "----------------------------------------\n";
 $body .= "Message:\n$message\n";
 
-$headers  = "From: Adeptecom Website <adnan@adeptecom.co>\r\n";
+$headers  = "From: Adeptecom Website <bilal@adeptecom.co>\r\n";
 $hname = str_replace(array("\r","\n","<",">"), "", $name);
 $headers .= "Reply-To: $hname <$email>\r\n";
 $headers .= "Content-Type: text/plain; charset=UTF-8\r\n";
