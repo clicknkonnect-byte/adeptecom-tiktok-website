@@ -33,7 +33,7 @@ from the footer "Buyer guides" column and 4+ links from "Related guides" blocks.
 | 19 | service-listings.html (strengthen) | no data yet | done 2026-12-15 |
 | 20 | service-ai-research.html (strengthen) | no data yet | done 2026-12-16 |
 | 21 | blog/tiktok-shop-listing-optimization.html | 8 impr, pos 54 | done 2026-12-18 |
-| 22 | blog/tiktok-shop-for-beauty-brands.html | 8 impr, pos 43 | open |
+| 22 | blog/tiktok-shop-for-beauty-brands.html | 8 impr, pos 43 | done 2026-12-21 |
 | 23 | blog/how-to-scale-tiktok-shop-sales.html (after its cooldown) | 11 impr, pos 40 | open |
 | 24 | blog/tiktok-shop-seller-onboarding-usa.html (after its cooldown) | 52 impr, pos 27.7 | open |
 | 25 | blog/is-tiktok-shop-worth-it-for-established-amazon-brands.html | 6 impr, pos 7.7 | open |

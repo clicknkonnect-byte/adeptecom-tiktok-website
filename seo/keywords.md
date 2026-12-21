@@ -549,6 +549,8 @@ anywhere on the site this run (no specific percentage was added to any page).
 | 114 | tiktok shop product listing optimization | informational | done 2026-12-18 |
 | 115 | tiktok shop listing score completeness accuracy conversion compliance | informational | todo |
 | 116 | tiktok shop product listing mistakes to avoid | informational | todo |
+| 117 | tiktok shop beauty qualification center | informational | done 2026-12-21 |
+| 118 | tiktok shop beauty content policy 2026 | informational | todo |
 
 Rows 114-116 added 2026-12-18 (live research for this run's REFRESH target,
 `blog/tiktok-shop-listing-optimization.html`, priority-queue row #21). GSC's
@@ -584,3 +586,19 @@ commerce streams is reported to count against the Account Health Rating —
 also not used this run (the page's new section stayed on the AHR basics
 rather than the livestream-specific rule), flagged for the LIVE-cluster or a
 future compliance refresh.
+
+Rows 117-118 added 2026-12-21 (live research for this run's REFRESH target,
+`blog/tiktok-shop-for-beauty-brands.html`, priority-queue row #22; GSC's
+page×query data for this page showed only one row under the 5-impression
+threshold — "tiktok shop for beauty brands", 2 impr, pos 47.5 — so per the
+playbook's fallback the page's own main topic drove the new section instead
+of a GSC-sourced query). Row 117 reflects live research (TikTok's 2026
+Content Policy and Product Listing Policy revisions, described by public
+reporting as paired with increased enforcement against existing listings and
+creator content, plus a formal Qualification Center application step for
+beauty/personal-care categories whose failure can cost Account Health points
+or lead to listing removal) and was used to drive this run's new
+answer-first H2 and FAQ item, so it's marked done. Row 118 (the underlying
+2026 policy update itself, as a standalone query) is a related angle for a
+future refresh, not used this run to avoid overloading one answer-first
+section.
