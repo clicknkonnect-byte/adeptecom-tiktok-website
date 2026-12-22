@@ -309,7 +309,7 @@ instead of third-party blog estimates.
 
 | 83 | tiktok shop agency sub-account access vs full account control | commercial | todo |
 | 84 | tiktok shop agency catalog sync and inventory buffer questions | commercial | todo |
-| 85 | should i manage my tiktok shop in-house or hire an agency | commercial | todo |
+| 85 | should i manage my tiktok shop in-house or hire an agency | commercial | done 2026-12-22 |
 | 86 | how is tiktok shop agency commission calculated gross or net of refunds | commercial | todo |
 | 87 | tiktok shop agency account health track record before hiring | commercial | todo |
 
@@ -551,6 +551,23 @@ anywhere on the site this run (no specific percentage was added to any page).
 | 116 | tiktok shop product listing mistakes to avoid | informational | todo |
 | 117 | tiktok shop beauty qualification center | informational | done 2026-12-21 |
 | 118 | tiktok shop beauty content policy 2026 | informational | todo |
+| 119 | tiktok shop managed service program pricing flat fee plus commission | informational | todo |
+| 120 | when to hire an in-house tiktok shop manager vs agency by revenue stage | commercial | todo |
+
+Rows 119-120 added 2026-12-22 (live research) — sourced while researching
+this run's NEW-POST target (row #85, "should i manage my tiktok shop
+in-house or hire an agency," now marked done): one source reports TikTok's
+own US managed-service pilot (distinct from the general in-house-vs-agency
+framing already covered by this run's post and by row #42) was expected to
+start around August 2026 with pricing reportedly near a $10,000 flat fee
+plus a 10-20% commission — not used this run beyond a brief, publicly-
+attributed mention, since the specific figures are third-party and
+unverified against TikTok's own documentation; worth its own future post
+once a primary source is available. Row 120 is a distinct buyer-side
+variant (one pricing guide suggests in-house hiring becomes the better
+default once TikTok Shop is a top-three channel for brands over roughly
+$20M in revenue) — a narrower, revenue-staged framing than this run's
+general decision-framework post, worth its own future long-tail coverage.
 
 Rows 114-116 added 2026-12-18 (live research for this run's REFRESH target,
 `blog/tiktok-shop-listing-optimization.html`, priority-queue row #21). GSC's
