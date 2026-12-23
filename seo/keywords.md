@@ -553,6 +553,23 @@ anywhere on the site this run (no specific percentage was added to any page).
 | 118 | tiktok shop beauty content policy 2026 | informational | todo |
 | 119 | tiktok shop managed service program pricing flat fee plus commission | informational | todo |
 | 120 | when to hire an in-house tiktok shop manager vs agency by revenue stage | commercial | todo |
+| 121 | when to hire a tiktok shop scaling service | commercial | done 2026-12-23 |
+| 122 | tiktok shop black friday cyber monday 2026 sales growth 84 percent | informational | todo |
+
+Rows 121-122 added 2026-12-23 (live research for this run's REFRESH target,
+`blog/how-to-scale-tiktok-shop-sales.html`, priority-queue row #23; GSC's
+page×query data for this page showed one qualifying row — "tiktok shop
+scaling services", 6 impr, pos 39.8, inside the widened 4-40 band — already
+addressed by the page's existing title/H2s, so this run added a new,
+distinct angle instead of duplicating). Row 121 reflects live research
+(industry guides disagree on one revenue threshold, ranging roughly $1M/yr
+total revenue to $100K+/mo TikTok Shop GMV, but agree on hero-SKU proof +
+~$20,000-$50,000/mo paid-amplification budget + creator-ops bandwidth as the
+real signal) and drove this run's new answer-first H2 #4 and FAQ item, so
+it's marked done. Row 122 (TikTok's own reported 84% YoY US seller sales
+growth for Black Friday/Cyber Monday 2026, used this run only as supporting
+color in the same section) is a related angle worth its own future
+post/section, not fully used this run to avoid overloading one H2.
 
 Rows 119-120 added 2026-12-22 (live research) — sourced while researching
 this run's NEW-POST target (row #85, "should i manage my tiktok shop
