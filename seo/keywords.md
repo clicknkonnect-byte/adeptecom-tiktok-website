@@ -555,6 +555,30 @@ anywhere on the site this run (no specific percentage was added to any page).
 | 120 | when to hire an in-house tiktok shop manager vs agency by revenue stage | commercial | todo |
 | 121 | when to hire a tiktok shop scaling service | commercial | done 2026-12-23 |
 | 122 | tiktok shop black friday cyber monday 2026 sales growth 84 percent | informational | todo |
+| 123 | how to vet an agency before letting them handle tiktok shop onboarding | commercial | done 2026-12-24 |
+| 124 | tiktok shop seller onboarding rejection reasons 2026 business name mismatch | informational | todo |
+| 125 | tiktok shop business representative verification video must match registration | informational | todo |
+
+Rows 123-125 added 2026-12-24 (live research for this run's STRENGTHEN
+target, `blog/tiktok-shop-seller-onboarding-usa.html`, priority-queue row
+#24; GSC's page×query data showed the page's own lead query, "tiktok shop
+seller onboarding process" (41 impr, pos 29.63), already answered by the
+page's existing H2 #3, so this run added a new, distinct angle instead of
+duplicating). Row 123 reflects live research on TikTok's Seller Center
+partner marketplace, authorized partner access vs. handing over an account
+password, and keeping your own master identity/bank record rather than a
+vendor's — drove this run's new answer-first H2 #10 and FAQ item, so it's
+marked done. Row 124 (a reportedly TikTok-published February 2026 list of
+onboarding rejection reasons — business name/address mismatches vs. IRS or
+business documents, illegible or wrong document types) comes only from
+consultancy blogs, not an official TikTok source found this run, so it was
+left unused pending a source with stronger provenance; flagged for a future
+refresh of H2 #7 (existing rejection-causes section) if corroborated. Row
+125 (a claim that TikTok confirmed in March 2026 that the business
+representative appearing in the verification video must match the person
+registered) is explicitly unconfirmed by any official source per this run's
+research — not used on the page, flagged only as a candidate to verify
+before any future use, per the no-invented-claims guardrail.
 
 Rows 121-122 added 2026-12-23 (live research for this run's REFRESH target,
 `blog/how-to-scale-tiktok-shop-sales.html`, priority-queue row #23; GSC's
