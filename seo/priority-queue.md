@@ -36,7 +36,7 @@ from the footer "Buyer guides" column and 4+ links from "Related guides" blocks.
 | 22 | blog/tiktok-shop-for-beauty-brands.html | 8 impr, pos 43 | done 2026-12-21 |
 | 23 | blog/how-to-scale-tiktok-shop-sales.html (after its cooldown) | 11 impr, pos 40 | done 2026-12-23 |
 | 24 | blog/tiktok-shop-seller-onboarding-usa.html (after its cooldown) | 52 impr, pos 27.7 | done 2026-12-24 |
-| 25 | blog/is-tiktok-shop-worth-it-for-established-amazon-brands.html | 6 impr, pos 7.7 | open |
+| 25 | blog/is-tiktok-shop-worth-it-for-established-amazon-brands.html | 6 impr, pos 7.7 | done 2026-12-25 |
 
 Already refreshed recently (skip until their cooldown ends): how-to-scale-tiktok-shop-sales (2026-11-17),
 tiktok-shop-seller-onboarding-usa (2026-11-18), how-much-does-a-tiktok-shop-agency-cost (restored 2026-11-16).
