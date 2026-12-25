@@ -56,10 +56,13 @@ $headers .= "Content-Type: text/plain; charset=UTF-8\r\n";
 
 if ($isLP) { $subject = "[AD LEAD] ".$subject; }
 $subject = $flag . $subject;
-$sent = @mail($to, $subject, $body, $headers);
+require_once __DIR__ . "/mailer.php";
+$sent = false; $via = "smtp";
+try { $sent = smtp_send_lead($to, $subject, $body, "bilal@adeptecom.co", "Adeptecom Website", $hname, $email); } catch (Throwable $e) { $sent = false; }
+if (!$sent) { $via = "php-mail"; $sent = @mail($to, $subject, $body, $headers); }
 try {
     require_once __DIR__ . "/lead-backup.php";
-    backup_lead(array("src"=>($isLP ? "ad-landing" : "site"), "name"=>$name, "email"=>$email, "brand"=>$brand, "whatsapp"=>$whatsapp, "plan"=>$plan, "market"=>$market, "shop"=>$shop, "revenue"=>$revenue, "tiktok_shop_status"=>$tts, "message"=>$message, "attribution"=>implode(" | ", $utm)), $sent, $body, $subject, $headers);
+    backup_lead(array("src"=>($isLP ? "ad-landing" : "site"), "name"=>$name, "email"=>$email, "brand"=>$brand, "whatsapp"=>$whatsapp, "plan"=>$plan, "market"=>$market, "shop"=>$shop, "revenue"=>$revenue, "tiktok_shop_status"=>$tts, "message"=>$message, "attribution"=>implode(" | ", $utm), "via"=>$via), $sent, $body, $subject, $headers);
 } catch (Throwable $e) { }
 if ($sent) { header($isLP ? "Location: thanks.html" : "Location: index.html?sent=1#contact"); }
 else { header("Location: $back?error=1".($isLP ? "#form" : "#contact")); }
