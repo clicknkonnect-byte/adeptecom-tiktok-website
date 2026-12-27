@@ -55,7 +55,7 @@
         <h2 class="lp-form-title">Get your free audit</h2>
         <p class="lp-form-sub">Takes 60 seconds &middot; reply within one business day</p>
         <div id="errmsg" class="form-msg err">Something went wrong. Please email bilal@adeptecom.co or use WhatsApp.</div>
-        <form method="post" action="contact.php" novalidate class="lp-form">
+        <form method="post" action="contact.php" class="lp-form">
           <input type="hidden" name="src" value="lp">
           <input type="hidden" name="utm_source"><input type="hidden" name="utm_medium"><input type="hidden" name="utm_campaign"><input type="hidden" name="utm_term"><input type="hidden" name="utm_content"><input type="hidden" name="gclid"><input type="hidden" name="fbclid"><input type="hidden" name="landing">
           <div class="grid-2">
@@ -64,7 +64,7 @@
           </div>
           <div class="grid-2">
             <div class="field"><label for="brand">Brand</label><input id="brand" name="brand" type="text" required autocomplete="organization"></div>
-            <div class="field"><label for="shop">Website or TikTok Shop URL</label><input id="shop" name="shop" type="text" inputmode="url" autocomplete="url"></div>
+            <div class="field"><label for="shop">Website or TikTok Shop URL</label><input id="shop" name="shop" type="text" inputmode="url" autocomplete="url" required></div>
           </div>
           <div class="grid-2">
             <div class="field"><label for="revenue">Monthly online revenue <span class="opt">(optional)</span></label>
