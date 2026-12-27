@@ -16,7 +16,7 @@ $isLP = ($src==="lp");
 $back = $isLP ? "free-audit.html" : "index.html";
 if ($message==="") { $message="(no message)"; }
 
-if ($name==="" || $email==="" || !filter_var($email, FILTER_VALIDATE_EMAIL)) {
+if ($name==="" || $email==="" || !filter_var($email, FILTER_VALIDATE_EMAIL) || ($isLP && ($brand==="" || $shop===""))) {
     header("Location: $back?error=1".($isLP ? "#form" : "#contact")); exit;
 }
 
