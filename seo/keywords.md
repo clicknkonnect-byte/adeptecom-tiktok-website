@@ -558,6 +558,32 @@ anywhere on the site this run (no specific percentage was added to any page).
 | 123 | how to vet an agency before letting them handle tiktok shop onboarding | commercial | done 2026-12-24 |
 | 124 | tiktok shop seller onboarding rejection reasons 2026 business name mismatch | informational | todo |
 | 125 | tiktok shop business representative verification video must match registration | informational | todo |
+| 126 | tiktok shop agency asking for full account access instead of a delegated sub-account | commercial | done 2026-12-28 |
+| 127 | tiktok shop agency selling one-off live events instead of a weekly program | commercial | todo |
+| 128 | tiktok shop agency retainer 6000-40000 per month plus 5-15 percent ad spend fee and 5-20 percent creator commission | commercial | todo |
+| 129 | tiktok shop us gmv h1 2026 11.8 billion up 103 percent yoy | informational | todo |
+
+Rows 126-129 added 2026-12-28 (live research for this run's REFRESH target,
+`blog/tiktok-shop-agency-usa.html` — the priority queue is now fully
+exhausted (all 25 rows done), so this run fell back to GSC-only selection
+per the playbook; this page's own main query, "tiktok shop agency," holds
+by far the highest single-query impression count (146 impr, pos 72.36)
+among non-cooldown pages, with no page's individual query clearing 5+
+impressions inside the 4-40 band, so the fallback rule applied). Row 126
+reflects a repeated theme across this run's agency-vetting research
+(5WPR, MDS.co, multiple vendor guides) — an agency asking for full account
+access/login instead of TikTok Shop Partner-style delegated sub-account
+access is a recurring red flag — and drove this run's new answer-first H2
+and FAQ item, so it's marked done. Row 127 (one-off "LIVE events" sold as a
+program vs. a real run-of-show/weekly-cadence service) is a related red
+flag from the same research not used this run to keep the new section
+focused; flagged for a future LIVE-cluster post or `service-live.html`
+refresh. Rows 128-129 (industry retainer pricing ranges and TikTok Shop's
+reported H1 2026 US GMV growth) were sourced for this run's step-0 trend
+research but not used on the page this run — no invented numbers were
+added, and Adeptecom's own published $499/$999/$1499 pricing was left
+untouched; flagged as background context for a future pricing or trends
+post.
 
 Rows 123-125 added 2026-12-24 (live research for this run's STRENGTHEN
 target, `blog/tiktok-shop-seller-onboarding-usa.html`, priority-queue row

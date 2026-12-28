@@ -40,3 +40,9 @@ from the footer "Buyer guides" column and 4+ links from "Related guides" blocks.
 
 Already refreshed recently (skip until their cooldown ends): how-to-scale-tiktok-shop-sales (2026-11-17),
 tiktok-shop-seller-onboarding-usa (2026-11-18), how-much-does-a-tiktok-shop-agency-cost (restored 2026-11-16).
+
+**Queue exhausted (2026-12-28):** all 25 rows above are now marked done. Per the playbook ("fall back to the
+GSC rules below only if the queue is empty"), the 2026-12-28 REFRESH run used GSC-only selection (see that
+date's GSC snapshot in `seo/rank-log.md`) and will keep doing so until this queue is re-ranked from fresh
+GSC data — it was last ranked 2026-11-18, already past its own "every 4 weeks" cadence. Flagged for a future
+run or the human team to rebuild this table.
