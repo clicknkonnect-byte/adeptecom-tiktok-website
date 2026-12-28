@@ -162,7 +162,7 @@ document.addEventListener('click',function(e){var a=e.target&&e.target.closest?e
    gads      = Google Ads tag ID, e.g. 'AW-123456789'
    gadsLabel = Google Ads conversion label for the lead action
    metaPixel = Meta (Facebook) Pixel ID, e.g. '123456789012345' */
-var ADS_CONFIG={gads:'AW-18299374699',gadsLabel:'8x6dCKWv-NAdEOuY6ZVE',metaPixel:''};
+var ADS_CONFIG={gads:'AW-18299374699',gadsLabel:'8x6dCKWv-NAdEOuY6ZVE',metaPixel:'',clarity:'z0iqe4jez5'};
 (function(){
   var K=['utm_source','utm_medium','utm_campaign','utm_term','utm_content','gclid','fbclid'];
   try{var q=new URLSearchParams(location.search),st=JSON.parse(localStorage.getItem('ad_attr')||'{}'),hit=false;
@@ -171,6 +171,7 @@ var ADS_CONFIG={gads:'AW-18299374699',gadsLabel:'8x6dCKWv-NAdEOuY6ZVE',metaPixel
     document.querySelectorAll('form[action="contact.php"]').forEach(function(f){K.concat(['landing']).forEach(function(k){var i=f.querySelector('input[name="'+k+'"]');if(!i){i=document.createElement('input');i.type='hidden';i.name=k;f.appendChild(i);}if(st[k])i.value=st[k];});});
   }catch(e){}
   if(ADS_CONFIG.gads&&typeof gtag==='function'){gtag('config',ADS_CONFIG.gads);}
+  if(ADS_CONFIG.clarity){(function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};t=l.createElement(r);t.async=1;t.src='https://www.clarity.ms/tag/'+i;y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y)})(window,document,'clarity','script',ADS_CONFIG.clarity);try{var q=new URLSearchParams(location.search),k=q.get('utm_term')||q.get('kw');if(window.clarity){if(q.get('gclid')||q.get('utm_source'))clarity('set','source',q.get('utm_source')||'google-ads');if(k)clarity('set','keyword',k);}}catch(e){}}
   if(ADS_CONFIG.metaPixel){!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');fbq('init',ADS_CONFIG.metaPixel);fbq('track','PageView');}
   if(document.body&&document.body.getAttribute('data-page')==='thanks'&&!/[?&]x=1/.test(location.search)){
     try{if(!sessionStorage.getItem('lp_lead')){sessionStorage.setItem('lp_lead','1');
