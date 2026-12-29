@@ -52,7 +52,7 @@ over the remaining informational rows starting next run.
 | 26 | what is a tiktok shop partner (tsp) | informational | todo |
 | 27 | questions to ask before hiring a tiktok shop agency | commercial | done 2026-10-12 |
 | 28 | tiktok shop live selling for supplement brands | informational | todo |
-| 29 | tiktok shop kpis and reporting agencies should track | informational | todo |
+| 29 | tiktok shop kpis and reporting agencies should track | informational | done 2026-12-29 |
 | 30 | tiktok shop creator content velocity strategy | informational | todo |
 
 Add new keyword ideas below over time (from competitor gaps + AI-query trends).
@@ -562,6 +562,10 @@ anywhere on the site this run (no specific percentage was added to any page).
 | 127 | tiktok shop agency selling one-off live events instead of a weekly program | commercial | todo |
 | 128 | tiktok shop agency retainer 6000-40000 per month plus 5-15 percent ad spend fee and 5-20 percent creator commission | commercial | todo |
 | 129 | tiktok shop us gmv h1 2026 11.8 billion up 103 percent yoy | informational | todo |
+| 130 | tiktok shop creator affiliate activation rate benchmark | informational | todo |
+| 131 | tiktok shop agency attribution events api vs pixel tracking | informational | todo |
+
+Rows 130-131 added 2026-12-29 (live research for this run's new post, `tiktok-shop-kpis-and-reporting-agencies-should-track.html`) — sourced from a 2026 affiliate-marketing benchmark guide citing a ~12-18% enrolled-creator activation-rate target, and a 2026 TikTok-measurement guide flagging server-side Events API plus pixel deduplication as the current attribution baseline versus older browser-only pixel templates.
 
 Rows 126-129 added 2026-12-28 (live research for this run's REFRESH target,
 `blog/tiktok-shop-agency-usa.html` — the priority queue is now fully
