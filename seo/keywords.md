@@ -564,6 +564,30 @@ anywhere on the site this run (no specific percentage was added to any page).
 | 129 | tiktok shop us gmv h1 2026 11.8 billion up 103 percent yoy | informational | todo |
 | 130 | tiktok shop creator affiliate activation rate benchmark | informational | todo |
 | 131 | tiktok shop agency attribution events api vs pixel tracking | informational | todo |
+| 132 | tiktok shop agency percentage of gmv contract red flags | commercial | done 2026-12-30 |
+| 133 | tiktok shop agency gross gmv vs cleared gmv definition | informational | todo |
+| 134 | tiktok shop agency creator commission double dipping rule | informational | todo |
+
+Rows 132-134 added 2026-12-30 (live research for this run's REFRESH target,
+`blog/tiktok-shop-agency-flat-fee-vs-percentage-of-gmv.html` — the priority
+queue remains fully exhausted, and GSC's page×query pull for this page
+returned only five single-impression anonymized rows, none clearing 5
+impressions, so per the playbook's fallback this run used the page's own
+main topic/query, which held 12 impressions at position ~17.8 (28d to
+2026-12-29) — the best-positioned commercial query on a non-cooldown page
+this run; see the 2026-12-30 GSC snapshot below). Row 132 reflects this
+run's new answer-first H2 and FAQ item on percentage-of-GMV contract red
+flags and is marked done. Row 133 (the gross-vs-"cleared"-GMV distinction
+several vendor guides draw) is a related angle already touched briefly in
+the page's existing contract-checklist H2, so it wasn't used to drive a
+whole new section this run; flagged for a future refresh if GSC ever
+surfaces it as its own query. Row 134 (industry guides describing TikTok's
+own seller documentation as barring an agency from collecting commission
+from both the seller and the creator's payout — "double dipping") drove
+this run's new section's contract-negotiation point and is flagged here
+for visibility, not used as a standalone keyword target since it's a
+contract clause, not a search phrase; verify against TikTok's current
+policy before quoting it as settled.
 
 Rows 130-131 added 2026-12-29 (live research for this run's new post, `tiktok-shop-kpis-and-reporting-agencies-should-track.html`) — sourced from a 2026 affiliate-marketing benchmark guide citing a ~12-18% enrolled-creator activation-rate target, and a 2026 TikTok-measurement guide flagging server-side Events API plus pixel deduplication as the current attribution baseline versus older browser-only pixel templates.
 
