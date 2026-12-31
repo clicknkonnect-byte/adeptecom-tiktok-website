@@ -213,7 +213,7 @@ affiliate GMV once a seeding pipeline has run for a while — a concentration
 pattern distinct from the existing commission-rate and seeding-strategy
 posts.
 
-| 68 | tiktok shop ai seller assistant and faq chatbot | informational | todo |
+| 68 | tiktok shop ai seller assistant and faq chatbot | informational | done 2026-12-31 |
 | 69 | tiktok shop gmv max ai bidding vs manual ad control | informational | todo |
 | 70 | ai content tools for tiktok shop creators | informational | todo |
 
@@ -567,6 +567,8 @@ anywhere on the site this run (no specific percentage was added to any page).
 | 132 | tiktok shop agency percentage of gmv contract red flags | commercial | done 2026-12-30 |
 | 133 | tiktok shop agency gross gmv vs cleared gmv definition | informational | todo |
 | 134 | tiktok shop agency creator commission double dipping rule | informational | todo |
+| 135 | tiktok shop seller ai homepage dashboard 5 agent beta | informational | done 2026-12-31 |
+| 136 | tiktok ai shopping assistant checkout vs seller assistant | informational | done 2026-12-31 |
 
 Rows 132-134 added 2026-12-30 (live research for this run's REFRESH target,
 `blog/tiktok-shop-agency-flat-fee-vs-percentage-of-gmv.html` — the priority
@@ -590,6 +592,8 @@ contract clause, not a search phrase; verify against TikTok's current
 policy before quoting it as settled.
 
 Rows 130-131 added 2026-12-29 (live research for this run's new post, `tiktok-shop-kpis-and-reporting-agencies-should-track.html`) — sourced from a 2026 affiliate-marketing benchmark guide citing a ~12-18% enrolled-creator activation-rate target, and a 2026 TikTok-measurement guide flagging server-side Events API plus pixel deduplication as the current attribution baseline versus older browser-only pixel templates.
+
+Row 68 marked done 2026-12-31 — this run's new answer-first H2/FAQ on `blog/tiktok-shop-ai-automation.html` directly covers it. Rows 135-136 added and marked done 2026-12-31 (live research for this run's STRENGTHEN target, `blog/tiktok-shop-ai-automation.html` — priority queue remains fully exhausted; GSC's page×query pull showed no non-cooldown page with a query clearing 5+ impressions in the 4-25 or widened 4-40 band, so per the playbook's final fallback this run used the non-cooldown page with the most impressions overall, which was this page at 292 impressions/28d, well ahead of any other eligible page; see the 2026-12-31 GSC snapshot below). Sourced from reporting that TikTok's Seller Assistant launched for US sellers in 2025 and draws on TikTok Shop's own knowledge base and Seller Academy content (not a general chatbot), a November 2026 TikTok Shop US Academy guide grouping this under a "Seller AI" name tied to Black Friday/Cyber Monday seasonal prep, a five-agent AI homepage dashboard TikTok has been testing in beta since April 2026 for a limited group of US sellers (including a Shop Insight Agent surfacing performance scores tied to affiliate/campaign access), and a separate, buyer-facing AI Shopping Assistant with one-click checkout TikTok introduced in October 2026 — a different product from the seller-side tools, which this run's new section explicitly distinguishes to avoid the real buyer-search confusion between the two.
 
 Rows 126-129 added 2026-12-28 (live research for this run's REFRESH target,
 `blog/tiktok-shop-agency-usa.html` — the priority queue is now fully
