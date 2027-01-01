@@ -3,6 +3,44 @@
 Appended every Friday (UTC weekday 5) per SEO-PLAYBOOK.md "Ranking levers" #3. Real GSC/GA4 numbers only;
 if a number can't be fetched, that's said explicitly rather than guessed.
 
+## 2027-01-01
+
+**GSC, last 7 days (2026-12-26 to 2027-01-01):** 0 clicks, 250 impressions, average position 55.66 — vs.
+the prior 7 days (2026-12-19 to 2026-12-25): 1 click, 326 impressions, average position 47.89. Impressions
+eased (−76, about −23%) and average position softened by roughly 8 places, consistent with the week's two
+highest-volume pages (`tiktok-shop-agency-usa.html`, `tiktok-shop-ai-automation.html`) both mid-refresh-cooldown
+and the query mix shifting toward lower-ranking long-tail terms.
+
+**Top 3 queries by impressions this week:**
+1. "adept" — 13 impressions, position 3.62 (brand term)
+2. "ai assistant for tiktok shop sellers" — 9 impressions, position 47.67
+3. "best tiktok shop agency for dtc brands" — 7 impressions, position 75.57
+
+**Top 3 pages that gained the most impressions week-over-week:**
+1. `tiktok-shop-ai-automation.html` (60 → 110 impressions, +50) — still the clearest momentum page on the site.
+2. `best-tiktok-shop-agency-for-ecommerce-brands.html` (26 → 40 impressions, +14).
+3. `about.html` (2 → 9 impressions, +7).
+Pages that pulled back this week: `tiktok-shop-agency-usa.html` (56 → 30, still recovering after its
+2026-12-28 refresh), `how-to-get-creators-for-tiktok-shop.html` (5 → 2), `service-live.html` (6 → not in
+this week's top-25 pull), `service-setup.html` (14 → not in this week's top-25 pull).
+
+**GA4, last 7 days (property 555389766):** 283 sessions total — Direct 208, Paid Search 59, Unassigned 8,
+AI Assistant 3, Organic Search 3, Organic Social 2. The 3 AI Assistant sessions were all from chatgpt.com,
+all landing on `/`. Form submissions and lead events this week: form_start 5, **form_submit 5**, generate_lead 3,
+audit_cta_click 1, contact_whatsapp 1 — reported as **form submissions**, never confirmed customers, per the
+playbook's honesty rule.
+
+**Pages changed this week:**
+- 2026-12-28 — `blog/tiktok-shop-agency-usa.html` — new answer-first H2 on red flags when vetting a TikTok Shop agency, matching FAQ.
+- 2026-12-29 — `blog/tiktok-shop-kpis-and-reporting-agencies-should-track.html` (new post, Tuesday) — buyer-checklist post on what KPIs/reporting a TikTok Shop agency should deliver.
+- 2026-12-30 — `blog/tiktok-shop-agency-flat-fee-vs-percentage-of-gmv.html` — new answer-first H2 on red flags in a percentage-of-GMV contract, matching FAQ.
+- 2026-12-31 — `blog/tiktok-shop-ai-automation.html` — new answer-first H2 on TikTok's Seller Assistant vs. the buyer-facing AI Shopping Assistant, matching FAQ.
+- 2027-01-01 (this run) — `blog/best-tiktok-shop-agency-for-ecommerce-brands.html` — new answer-first H2 "Is a TikTok Shop agency for DTC brands different from one for ecommerce brands generally?", matching FAQ.
+
+All five SEO commits landed on schedule this week (Mon refresh, Tue new post, Wed refresh, Thu strengthen,
+Fri refresh) — no missed days. `priority-queue.md` remains fully exhausted (all 25 rows done since 2026-12-28)
+and still needs re-ranking from fresh GSC data before it can resume driving REFRESH/STRENGTHEN page selection.
+
 ## 2026-12-25
 
 **GSC, last 7 days (2026-12-17 to 2026-12-23):** 2 clicks, 326 impressions, average position 45.81 — vs.
